@@ -1,0 +1,20 @@
+# Guia de pronúncia (Vídeo 13)
+- Borova — BÓ-ro-va
+- Oskil — ÓS-kil
+- Serédnie — se-RÉD-ni-e
+- Kolodiázi — ko-lo-DIÁ-zi
+- Kolisnykivka — ko-lis-NÍ-kiv-ka
+- Kruhliakivka — kru-hlia-KÍV-ka (Nova Kruhliakivka igual)
+- Novoplatonivka — no-vo-pla-to-NÍV-ka
+- Borivska Andriivka — bo-RÍV-ska an-DRÍ-iv-ka
+- Zelenyi Hai — ze-LÊ-ni RÁI
+- Bohuslavka — bo-hus-LÁV-ka
+- Lozova — lo-ZÔ-va
+- Hrékivka — HRÉ-kiv-ka
+- Horokhovatka — ho-ro-ho-VÁT-ka
+- Kolomyichykha — ko-lo-MÍI-tchi-ha
+- Pishchana — pich-TCHÁ-na
+- Kupiansk — KU-piansk
+- Kostiantyn Mashovets — kos-tian-TÍN ma-CHÓ-vets
+- P-79 — "pê setenta e nove"; FAB-3000 — "fab três mil"
+- DeepState — dip-stêit; ISW — i-ésse-dáblio
