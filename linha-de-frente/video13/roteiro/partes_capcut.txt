@@ -1,9 +1,9 @@
 GUIA DE VOZ: use a MESMA voz e a mesma configuração (velocidade, tom) nas 3 partes. Tom constante, de notícia, sem dramatizar. Cole só o texto abaixo de cada marcador; o marcador não é para gravar.
 
-[PARTE 1 de 3 — 2853 caracteres]
+[PARTE 1 de 3 — 2638 caracteres]
 Cento e oitenta quilômetros quadrados. É quase a área inteira da cidade de Recife, e foi isso que a Rússia perdeu entre Borova e Lyman desde setembro.
 Eu mesmo fiz a conta. Peguei o mapa do DeepState, o projeto ucraniano que só pinta território depois de ver prova, e comparei dois dias. Primeiro de setembro: os vilarejos de Serédnie e Kolodiázi, ao norte de Lyman, estavam vermelhos. Quinze de dezembro: voltaram para a Ucrânia.
-E esse é o número do mapa mais cauteloso que existe. Os observadores militares falam em avanços maiores, mais ao norte, que o DeepState ainda nem colocou na tela.
+E esse é o número do mapa mais cauteloso que existe. E tem gente vendo mais do que isso. O AMK Mapping, um projeto que acompanha o front por imagens, fala em mais de cem quilômetros quadrados retomados só no último mês, e em grupos russos cercados perto de Kolisnykivka. Boa parte disso o DeepState ainda nem colocou na tela.
 Nos boletins de Moscou, você não vai ouvir uma palavra sobre isso.
 Hoje a gente vai no mapa, de Borova até a fronteira de Luhansk, ver onde os russos perderam chão, por que o comando deles não mandou ajuda e qual vitória russa nessa região nunca existiu de verdade.
 Começa por Borova. É uma cidade pequena da região de Kharkiv, colada no rio Oskil. Quem segura Borova segura as travessias do rio, e quem segura as travessias decide por onde passa a comida, a munição e os feridos de toda essa parte do front.
@@ -14,9 +14,9 @@ Segundo Mashovets, a infantaria russa que sobrou está escondida num bosque, no 
 Mais ao sul, o avanço foi mais rápido. Partindo de Novoplatonivka, os ucranianos andaram pelo menos sete quilômetros e meio em duas semanas, também segundo Mashovets. Pegaram Borivska Andriivka e chegaram a setecentos metros de Zelenyi Hai.
 Outro grupo, vindo de Bohuslavka, passou por Nova Kruhliakivka e encostou na entrada oeste de Lozova. Do outro lado da estrada P-setenta e nove, grupos russos ficaram isolados numa linha de árvores, sem ligação com o resto da tropa.
 O DeepState ainda mostra Lozova ocupada e Borivska Andriivka em disputa, então esses dois pontos dependem de confirmação.
-Vamos ao sul do setor, onde o mapa já confirmou. Serédnie, Kolodiázi e Nove, no caminho entre Borova e Lyman, passaram para o lado ucraniano. E tem um detalhe de que eu gosto muito: Hrékivka, um vilarejo que já fica dentro da região de Luhansk, deixou de aparecer como ocupado e virou zona cinzenta. Luhansk é justamente a região que Moscou já anunciou ter tomado por completo.
 
-[PARTE 2 de 3 — 2779 caracteres]
+[PARTE 2 de 3 — 2773 caracteres]
+Vamos ao sul do setor, onde o mapa já confirmou. Serédnie, Kolodiázi e Nove, no caminho entre Borova e Lyman, passaram para o lado ucraniano. E tem um detalhe de que eu gosto muito: Hrékivka, um vilarejo que já fica dentro da região de Luhansk, deixou de aparecer como ocupado e virou zona cinzenta. Luhansk é justamente a região que Moscou já anunciou ter tomado por completo.
 Quem está fazendo isso? Analistas que acompanham o setor apontam a Terceira Brigada de Assalto e a Septuagésima Sétima Brigada Aeromóvel na frente, com forças especiais e unidades de drones ajudando. A Terceira de Assalto conhece esse chão. Em dois mil e vinte e quatro, quando as tropas de Moscou tentaram chegar a Borova, o vice-comandante da brigada, Maksym Zhorin, escreveu que o inimigo "não conseguiu tomar nem um metro de terra". Dois anos depois, a mesma brigada está do outro lado da conta, tomando terra de volta.
 Duas brigadas puxando a ofensiva. Pouca gente para tanto chão.
 Do outro lado, segundo os próprios canais russos, as tropas que seguram a linha estão pedindo ajuda e não recebem.
@@ -28,10 +28,10 @@ E os ataques russos seguem sem resultado. Nos relatórios de doze, catorze e qui
 Só que, para quem assiste à TV russa, Borova já caiu faz tempo.
 Em maio deste ano, soldados russos gravaram vídeos de "captura" de Borova e o comando russo anunciou a "libertação" da cidade. A imprensa ucraniana descobriu depois onde as imagens foram feitas: em Kolomyichykha, um vilarejo já ocupado, a vinte e seis quilômetros dali. Borova nunca saiu das mãos ucranianas.
 O truque ficou mais sofisticado. O ISW contou pelo menos trinta e cinco vídeos suspeitos de bandeira russa sendo fincada, feitos ou alterados com inteligência artificial, só entre junho e agosto. Num deles, sinalizado pelo DeepState, um soldado russo do tamanho de um prédio aparece andando pelo vilarejo de Oskil.
+
+[PARTE 3 de 3 — 1280 caracteres]
 Na minha leitura, isso ajuda a explicar a falta de reforço. Um general que planeja olhando para vídeo falso acha que a linha está firme, e não manda ninguém.
 Por que, então, o mapa demora para mostrar tudo? Porque a Ucrânia segura a divulgação por segurança, e o DeepState só pinta um vilarejo de azul quando tem imagem geolocalizada. O que aparece na tela hoje é o piso, não o teto.
-
-[PARTE 3 de 3 — 896 caracteres]
 Mashovets enxerga mais uma coisa nessa ofensiva: ela prepara o terreno para juntar a cabeça de ponte de Kupiansk com o trecho que a Ucrânia já tem na margem leste do Oskil, mais ao sul. Se essas duas pontas se encontrarem, os russos que sobraram entre elas ficam presos contra o rio.
 Por enquanto, é uma possibilidade, e eu vou acompanhar de perto.
 Na minha opinião, o desgaste de várias frentes está sabotando a estratégia russa, porque a guerra já se arrasta há anos, e as promessas feitas a grande parte dos soldados e dos recém-alistados não estão se confirmando.
