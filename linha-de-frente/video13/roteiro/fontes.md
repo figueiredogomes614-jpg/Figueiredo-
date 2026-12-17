@@ -8,3 +8,4 @@
 - Captura encenada de Borova filmada em Kolomyichykha (26 km): Euromaidan Press, 18/05/2026: https://euromaidanpress.com/2026/05/18/russians-stormed-empty-houses-for-the-cameras-26-km-from-the-town-they-claimed-to-take-and-russias-top-general-announced-its-liberation/
 - Vídeos de IA (ISW: ≥35 suspeitos entre 01/06 e 30/08; soldado gigante em Oskil apontado pelo DeepState): https://united24media.com/war-in-ukraine/ukraine-spots-ai-generated-russian-advance-video-giant-soldiers-and-even-the-buildings-are-fake-21824 ; https://theins.press/en/news/295482
 - NÃO usado: "150 km² a leste do Oskil" e "Kolisnykivka cercada" (vêm do canal de referência / sem confirmação).
+- Fala de Maksym Zhorin (vice-comandante da 3ª de Assalto, 2024): "failed to capture even a meter of land" — https://kyivindependent.com/ukraines-3rd-assault-brigade-says-it-halted-russian-advance-in-direction-of-kharkiv-oblasts-borova/

@@ -18,3 +18,4 @@
 - Kostiantyn Mashovets — kos-tian-TÍN ma-CHÓ-vets
 - P-79 — "pê setenta e nove"; FAB-3000 — "fab três mil"
 - DeepState — dip-stêit; ISW — i-ésse-dáblio
+- Maksym Zhorin — MAK-sim JÔ-rin
