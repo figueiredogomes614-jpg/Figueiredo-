@@ -8,7 +8,7 @@ Os marcadores entre colchetes NÃO são lidos.
 
 NARRAÇÃO
 
-[PARTE 1 de 5 — 2.597 caracteres]
+[PARTE 1 de 5 — 2.386 caracteres]
 
 [CAPÍTULO 1 — A cidade que quase parou]
 
@@ -38,9 +38,9 @@ A resposta estava a poucos quilômetros do centro, numa argila avermelhada que, 
 
 Terras raras são um grupo de dezessete elementos químicos. O nome engana: elas aparecem em vários lugares da crosta da Terra. O difícil é achar em quantidade que valha a pena e, principalmente, separar um elemento do outro.
 
-Quatro deles valem ouro para a indústria. Neodímio, praseodímio, disprósio e térbio. Com eles se faz o ímã mais forte que existe, do tamanho de uma moeda, capaz de segurar um peso muitas vezes maior que o dele.
+[PARTE 2 de 5 — 2.321 caracteres]
 
-[PARTE 2 de 5 — 2.598 caracteres]
+Quatro deles valem ouro para a indústria. Neodímio, praseodímio, disprósio e térbio. Com eles se faz o ímã mais forte que existe, do tamanho de uma moeda, capaz de segurar um peso muitas vezes maior que o dele.
 
 Esse ímã está no seu celular, no fone de ouvido, no motor do carro elétrico e no gerador da turbina eólica. Está também em radares, drones e mísseis. Quem controla o ímã controla uma parte grande da economia deste século.
 
@@ -52,15 +52,7 @@ Esse tipo de depósito é comum no sul da China, e é de lá que sai a maior par
 
 A empresa que explora Pela Ema se chama Serra Verde. Foram quase catorze anos entre as primeiras pesquisas e a mina funcionando. A produção comercial começou em janeiro de dois mil e vinte e quatro, e a empresa afirma ser a única produtora em grande escala, fora da Ásia, dos quatro elementos que vão no ímã.
 
-Do chão até o motor, o caminho é longo. Vale acompanhar passo a passo, porque o dinheiro de verdade mora nele.
-
-Primeiro, a argila é lavada, e a água que escorre leva junto os elementos. Eles são recolhidos e viram um pó, o carbonato misto. É esse pó que sai de Minaçu.
-
-O segundo passo é o mais difícil de toda essa indústria: separar um elemento do outro. Quimicamente eles são quase iguais, feito irmãos gêmeos. A separação usa centenas de tanques em fila, e em cada um a mistura sai um tiquinho mais pura.
-
-Depois, cada óxido separado vira metal. O neodímio é derretido junto com ferro e boro e forma uma liga. Essa liga é moída até ficar mais fina que farinha, prensada dentro de um campo magnético para os grãos apontarem todos para o mesmo lado, e assada num forno até virar um bloco duro. O bloco é cortado, ganha uma capa de níquel para não enferrujar e, só no fim, é magnetizado.
-
-A cada etapa o preço sobe. O quilo do pó que sai da mina vale uma pequena parte do quilo do ímã pronto.
+O pó que sai de Minaçu ainda está longe de virar ímã. O passo mais difícil vem depois: separar um elemento do outro, que são quase iguais, feito irmãos gêmeos. É nessa etapa que a China manda no mundo. E é nela que o preço dispara.
 
 A meta da primeira fase é chegar a quatro mil toneladas de óxidos de terras raras por ano no segundo trimestre de dois mil e vinte e sete. Parece pouco perto de uma safra de soja. Só que cada quilo de térbio, no contrato que a gente vai ver daqui a pouco, tem preço mínimo de mais de dois mil dólares.
 
@@ -70,9 +62,9 @@ E o motivo está do outro lado do mundo.
 
 [CAPÍTULO 3 — O mundo de olho em Goiás]
 
-[PARTE 3 de 5 — 2.561 caracteres]
-
 Segundo o Serviço Geológico dos Estados Unidos, a China tirou do chão perto de setenta por cento desse minério no planeta em dois mil e vinte e cinco. Na separação e no refino, a fatia chinesa chega perto de noventa por cento, segundo a Agência Internacional de Energia.
+
+[PARTE 3 de 5 — 2.452 caracteres]
 
 Em abril de dois mil e vinte e cinco, Pequim apertou o controle sobre a exportação de sete terras raras, entre elas o disprósio e o térbio. Seis meses depois, ampliou a lista. Um mês mais tarde, suspendeu parte das novas regras por um ano, mas as de abril continuam valendo.
 
@@ -96,13 +88,13 @@ O Brasil também percebeu o valor do que tem. Em dezembro de dois mil e vinte e 
 
 Tem um número do próprio governo americano que mostra o tamanho da chance. A China tem quarenta e quatro milhões de toneladas de reservas. O Brasil tem VINTE E UM milhões, quase metade.
 
-[PARTE 4 de 5 — 2.220 caracteres]
-
 Mas no ano passado, para cada tonelada que o Brasil tirou do chão, a China tirou cento e trinta e cinco.
 
 O tesouro está aqui. A produção ainda está engatinhando.
 
 [CAPÍTULO 4 — Quando o mundo buscava terra rara no Brasil]
+
+[PARTE 4 de 5 — 2.058 caracteres]
 
 Só que nem sempre foi assim. Teve uma época em que o mundo vinha buscar terras raras nas praias brasileiras.
 

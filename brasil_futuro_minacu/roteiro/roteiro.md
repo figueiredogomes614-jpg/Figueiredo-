@@ -37,8 +37,8 @@ Narração completa: `narracao_para_copiar.txt` · Fontes: `fontes.md` · Títul
 - Barras: reserva China 44 × Brasil 21; produção 270.000 × 2.000.
 - Botão de inscrição ~3:30 e ~7:00 (trecho de vídeo limpo).
 
-**Cap. 2 (novo bloco) — Da argila ao ímã (~4:30–5:45)**
-- MARCA 4 (corte 3D/2D em sequência): lavagem → carbonato → fileira de tanques de separação → metal → liga → pó → prensa com campo magnético → forno → capa de níquel → ímã. Preço subindo num contador dourado a cada etapa.
+**Cap. 2 — ponte curta (~4:30)**
+- 15 s: pó de Minaçu → ícone de "separação" com bandeira da China → contador dourado de preço subindo. Sem explicação técnica.
 
 **Cap. 4 — Quando o mundo buscava terra rara no Brasil (~10:00–12:00)**
 - Mapa: Prado (BA) e Guarapari (ES), setas de navios para a Europa (pinos na palavra).
