@@ -1,66 +1,67 @@
-# Roteiro visual — Minaçu (Brasil do Futuro, ~15 min)
+# Roteiro visual — A descoberta em Goiás que EUA e China DISPUTAM (12:44)
 
-Narração completa: `narracao_para_copiar.txt` · Fontes: `fontes.md` · Títulos: `titulos.md`
+Tempos reais do áudio final (`audio/narracao/narracao.wav`). Narração: `narracao_para_copiar.txt` · Fontes: `fontes.md`
 
-## Mapa de retenção
-| Tempo aprox. | Gancho |
-|---|---|
-| 0:00 | Data + primeira carga para os EUA + contrato de 15 anos |
-| 0:40 | "Segunda maior reserva do planeta" |
-| 1:30 | A cidade que virou "fantasma" |
-| 3:00 | O ímã do tamanho de uma moeda (celular, carro elétrico, míssil) |
-| 4:00 | Argila que se lava em vez de rocha que se explode |
-| 5:00 | Térbio com preço mínimo de mais de US$ 2 mil o quilo |
-| 5:30 | Contratos com a China cortados → "o motivo está do outro lado do mundo" |
-| 6:30 | US$ 750 mi do Departamento de Guerra + US$ 2,8 bi da compra |
-| 8:00 | Brasil estuda limitar a exportação (CNN) |
-| 8:30 | 21 mi × 44 mi de toneladas; 1 para 135 |
-| 9:30 | Da argila ao ímã: MagBras em Lagoa Santa |
-| 10:30 | Opinião + pergunta de comentário |
+## Cap. 1 — A cidade que quase parou (0:00–2:18)
+| Tempo | Fala | Tela |
+|---|---|---|
+| 0:00 | "Outubro de 2026… primeira carga" | VÍDEO real da mina/usina em movimento + data em dourado; som de impacto |
+| 0:09 | "governo dos EUA… QUINZE anos" | bandeira dos EUA + cartão dourado "15 ANOS" |
+| 0:15 | "Esse pó vem de Minaçu" | MARCA 1: globo gira, desce até Goiás e até Minaçu; cartão "27 mil habitantes · 500 km de Goiânia" |
+| 0:25 | "carro elétrico, turbina, míssil" | 3 imagens rápidas, uma em cada palavra |
+| 0:35 | "SEGUNDA maior reserva" | número "2º" grande dourado, clarão |
+| 0:43 | "o like ajuda…" | botão de inscrição (1º) |
+| 0:49 | volta à origem | chicote dourado → Cap. 1 |
+| 1:00 | nome "mina + açu", jazida de 1962 | mina de amianto Cana Brava; tag "Cana Brava · 1962" |
+| 1:20 | STF 2017, lei de Goiás | foto do STF; linha do tempo curta 2017 → 2019 → 2024 |
+| 1:42 | "cidade fantasma" | rua vazia de Minaçu, tom frio |
+| 1:53 | "entre dois lagos" | mapa com os dois lagos + cartão com foto do lago Serra da Mesa |
+| 2:12 | "argila avermelhada" | close de argila vermelha |
 
-## Cenas por capítulo (as 5 marcas do canal)
-**Cap. 1 — A cidade que quase parou (0:00–2:30)**
-- MARCA 1: globo de satélite gira, aproxima do Brasil e desce até Minaçu (pino entre os lagos Serra da Mesa e Cana Brava).
-- Cartão dourado: "27 mil habitantes · 500 km de Goiânia".
-- Fotos/vídeos reais: cidade de Minaçu, mina de amianto Cana Brava, lago de Serra da Mesa.
-- Botão de inscrição na palavra "like".
+## Cap. 2 — O tesouro na argila (2:18–4:48)
+| Tempo | Fala | Tela |
+|---|---|---|
+| 2:18 | "17 elementos" | tabela periódica, 17 acendem |
+| 2:34 | "Neodímio, praseodímio, disprósio, térbio" | 4 acendem em dourado, um em cada nome |
+| 2:40 | "ímã do tamanho de uma moeda" | vídeo: ímã de neodímio segurando peso |
+| 2:48 | "celular, fone, carro elétrico, turbina" | mosaico 2×2 entrando na palavra |
+| 3:15 | "Pela Ema… argila iônica" | MARCA 4: corte 3D do solo → grão com íons → lavagem com sal |
+| 3:45 | "sul da China" | mapa com o sul da China |
+| 3:55 | Serra Verde, 14 anos, 2024 | vídeo da mina; tag "Serra Verde · desde 2024" |
+| 4:05 | ponte "irmãos gêmeos" | pó → separação com bandeira da China → contador de preço subindo |
+| 4:31 | "mais de 2 mil dólares" | cartão dourado "US$ 2.050/kg · térbio" |
+| 4:45 | "outro lado do mundo" | chicote dourado |
 
-**Cap. 2 — O tesouro na argila (2:30–5:30)**
-- Tabela periódica com os 17 elementos acendendo; 4 em dourado (Nd, Pr, Dy, Tb).
-- MARCA 4 (corte 3D): camadas do solo → grãos de argila com os íons grudados → lavagem com solução de sal soltando os elementos.
-- Ímã de neodímio segurando peso (vídeo livre); carro elétrico, turbina, celular.
-- Cartão dourado: "US$ 2.050 por quilo de térbio (preço mínimo)".
+## Cap. 3 — O mundo de olho em Goiás (4:48–7:41)
+| Tempo | Fala | Tela |
+|---|---|---|
+| 4:48 | 70% e 90% | barras: China × mundo |
+| 5:05 | restrições de Pequim | foto de Xi Jinping (tag "presidente da China") + calendário abr/out/nov 2025 |
+| 5:24 | "fábrica na Alemanha… caça" | linha de montagem + caça |
+| 5:35 | 750 milhões, 15 anos | cartão dourado; foto de Trump (tag "presidente dos EUA") |
+| 6:09 | 2,8 bilhões | contador dourado subindo; botão de inscrição (2º) por volta de 6:30 |
+| 6:45 | "a ordem dos fatos" | MARCA 2: mapa-múndi, seta da China fechando, setas dos EUA, Europa, Japão e Canadá até Goiás |
+| 6:56 | CNN, governo estuda | Palácio do Planalto / bandeira do Brasil (sem político) |
+| 7:20 | 44 × 21 milhões; 1 para 135 | barras douradas e pilha de 135 blocos × 1 |
 
-**Cap. 3 — O mundo de olho em Goiás (5:30–8:45)**
-- MARCA 2: mapa-múndi com setas de China, EUA, Europa, Japão e Canadá chegando ao pino em Goiás, cada seta entrando na palavra.
-- Cartões: "US$ 750 milhões · 15 anos", "US$ 2,8 bilhões".
-- Barras: reserva China 44 × Brasil 21; produção 270.000 × 2.000.
-- Botão de inscrição ~3:30 e ~7:00 (trecho de vídeo limpo).
+## Cap. 4 — Quando o mundo buscava terra rara no Brasil (7:41–9:31)
+| Tempo | Fala | Tela |
+|---|---|---|
+| 7:47 | 1885, Prado (BA) | mapa: pino em Prado e cartão com a praia; seta de navio até a Europa |
+| 8:03 | Auer von Welsbach, lampião | retrato dele + lampião a gás aceso |
+| 8:20 | Guarapari | praia de areia preta (Commons) |
+| 8:42 | Orquima, Krumholz | foto de época ou tag com nome |
+| 8:58 | Nautilus | USS Nautilus (Marinha dos EUA, domínio público), clarão |
+| 9:10 | "70 anos atrás" | MARCA 5: linha do tempo dourada 1885 → 1950 → 2000 → 2024 |
 
-**Cap. 2 — ponte curta (~4:30)**
-- 15 s: pó de Minaçu → ícone de "separação" com bandeira da China → contador dourado de preço subindo. Sem explicação técnica.
-
-**Cap. 4 — Quando o mundo buscava terra rara no Brasil (~10:00–12:00)**
-- Mapa: Prado (BA) e Guarapari (ES), setas de navios para a Europa (pinos na palavra).
-- Fotos de época (domínio público): lampião a gás com camisa, praias de areia preta de Guarapari, USS Nautilus (foto da Marinha dos EUA, domínio público).
-- Cartão: "Orquima · São Paulo · anos 1940–50"; foto de Pawel Krumholz se houver livre (senão, tag com nome).
-- MARCA 5 começa aqui: linha do tempo dourada 1885 → 1950 → 2000 → 2024.
-
-**Cap. 5 — Do ouro de Goiás ao ímã (~12:00–fim)**
-- MARCA 5: linha do tempo dourada: ouro de Goiás (século 18) → amianto (1962) → terras raras (2024) → ímã brasileiro (meta 2028).
-- Lagoa Santa (MG): CIT Senai / MagBras.
-- Pergunta final na tela + botão de inscrição.
-
-## Lugares citados (precisam de foto ou vídeo livre)
-| Minuto aprox. | Lugar |
-|---|---|
-| 0:20 | Minaçu (vista da cidade) |
-| 1:20 | Mina de amianto Cana Brava |
-| 2:00 | Lago de Serra da Mesa / usina |
-| 4:00 | Mina Pela Ema (Serra Verde) |
-| 9:00 | Assentamentos / córregos da região (opcional) |
-| 10:30 | Praias de Prado (BA) e Guarapari (ES) |
-| 11:30 | Orquima, São Paulo (foto de época) |
-| 14:00 | CIT Senai ITR, Lagoa Santa (MG) |
-
-Imagens da BBC NÃO entram (direitos autorais). Fotos da Serra Verde e da USA Rare Earth: só material de divulgação para imprensa, com crédito.
+## Cap. 5 — Do ouro de Goiás ao ímã (9:31–12:44)
+| Tempo | Fala | Tela |
+|---|---|---|
+| 9:31 | ouro, bandeirantes | linha do tempo: ouro → gado → soja → amianto → terras raras; botão de inscrição (3º) ~9:40 |
+| 9:56 | Minaçu hoje (terreno, escola) | casas, escola, comércio; cartões "R$ 30 mil → R$ 60 mil" e "300 alunos" |
+| 10:30 | assentamentos, fiscalização | córrego e cerrado, tom neutro |
+| 10:42 | 4 mil processos | contador dourado "+4.000" |
+| 11:05 | Lagoa Santa, MagBras | laboratório do Senai |
+| 11:46 | opinião | imagens de orgulho: ímã pronto, carro elétrico, bandeira |
+| 12:23 | inscrição | botão de inscrição (4º) |
+| 12:34 | pergunta final | pergunta na tela em branco e dourado |
