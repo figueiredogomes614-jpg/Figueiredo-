@@ -1,7 +1,7 @@
 /* utilidades: número que conta, linha do tempo, mostrar até/desde, véu */
 import React from "react";
 import {AbsoluteFill, useCurrentFrame, interpolate, Easing} from "remotion";
-import {MONT, f, useDims} from "./lib";
+import {MONT, f, useDims, BrilhoQuadro} from "./lib";
 import {COR} from "./geo";
 const prog = (fr: number, at: number, dur: number, ease = Easing.inOut(Easing.cubic)) => interpolate(fr, [f(at), f(at + dur)], [0, 1], {extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease});
 /* ---------- número grande que conta (dinheiro, quantidades) ---------- */
@@ -14,8 +14,9 @@ export const Numero: React.FC<{de?: number; ate: number; at: number; dur?: numbe
   const txt = v.toLocaleString("pt-BR", {minimumFractionDigits: dec, maximumFractionDigits: dec});
   return (
     <div style={{position: "absolute", top: y ?? H * 0.45, left: 0, ...(w ? {width: w} : {right: 0}), textAlign: "center", transform: "translateY(-50%)"}}>
-      <div style={caixa ? {display: "inline-block", padding: "34px 60px 38px", border: `5px solid ${COR.ouro}`, borderRadius: 18, background: "rgba(5,40,28,.82)", boxShadow: "0 0 50px rgba(246,200,71,.25), 0 24px 70px rgba(0,0,0,.5)", maxWidth: (w ?? 1920) - 120, transform: `scale(${0.9 + 0.1 * prog(fr, at, 0.4)})`} : {}}>
+      <div style={caixa ? {display: "inline-block", padding: "34px 60px 38px", border: `5px solid ${COR.ouro}`, borderRadius: 18, background: "linear-gradient(135deg, #1f7351 0%, #0d4a33 45%, #072a1e 100%)", boxShadow: "0 0 40px rgba(246,200,71,.22), 0 24px 70px rgba(0,0,0,.5)", maxWidth: (w ?? 1920) - 120, position: "relative", overflow: "hidden", transform: `scale(${0.9 + 0.1 * prog(fr, at, 0.4)})`} : {}}>
       <div style={{fontFamily: MONT, fontWeight: 900, fontSize: size, color: COR.ouro, lineHeight: 1, textShadow: "0 10px 50px rgba(0,0,0,.7)", letterSpacing: -4, whiteSpace: "nowrap"}}>{prefixo}{txt}{sufixo}</div>
+      {caixa && <BrilhoQuadro at={at} />}
       {sub && <div style={{fontFamily: MONT, fontWeight: 800, fontSize: 48, color: "white", letterSpacing: 6, marginTop: 18, ...(caixa ? {fontSize: 36, letterSpacing: 3} : {}), textTransform: "uppercase", opacity: prog(fr, at + 0.3, 0.4)}}>{sub}</div>}
       </div>
     </div>

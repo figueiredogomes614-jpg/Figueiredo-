@@ -10,6 +10,6 @@ for i in 0 1 2 3 4; do
 done
 printf "file 'p0.mp4'\nfile 'p1.mp4'\nfile 'p2.mp4'\nfile 'p3.mp4'\nfile 'p4.mp4'\n" > out/previa/lista.txt
 ffmpeg -y -loglevel error -f concat -safe 0 -i out/previa/lista.txt -c copy out/previa/video_mudo.mp4
-npx remotion render src/index.ts Video out/previa/audio.wav --codec=wav --log=error
+[ -n "$REFAZ_AUDIO" ] || [ ! -s out/previa/audio.wav ] && npx remotion render src/index.ts Video out/previa/audio.wav --codec=wav --log=error || true
 ffmpeg -y -loglevel error -i out/previa/video_mudo.mp4 -i out/previa/audio.wav -c:v copy -c:a aac -b:a 160k -shortest out/previa_minacu.mp4
 echo PRONTO

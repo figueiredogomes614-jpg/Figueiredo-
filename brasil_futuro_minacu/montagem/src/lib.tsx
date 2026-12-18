@@ -13,7 +13,7 @@ import {geoNaturalEarth1, geoPath} from "d3-geo";
 import {feature} from "topojson-client";
 import mundo110 from "world-atlas/countries-110m.json";
 
-export const MONT = "Montserrat";
+export const MONT = "'Barlow Condensed', Montserrat";
 export const PLAY = "'Playfair Display'";
 export const PLAYN = "'Playfair Display'";
 export const HAND = "Caveat";
@@ -566,4 +566,17 @@ export const Grain: React.FC = () => {
       <AbsoluteFill style={{background: "radial-gradient(ellipse at center, transparent 65%, rgba(0,0,0,.3) 100%)"}} />
     </AbsoluteFill>
   );
+};
+
+
+/** Faixa de luz diagonal que atravessa um quadro (estilo do vídeo do vulcão). Colocar dentro de um container com overflow hidden e position relative. */
+export const BrilhoQuadro: React.FC<{at: number; cada?: number}> = ({at, cada = 4}) => {
+  const fr = useCurrentFrame() - f(at + 0.35);
+  if (fr < 0) return null;
+  const ciclo = f(cada), d = 30;
+  const k = fr % ciclo;
+  if (k > d) return null;
+  const x = -60 + (k / d) * 220;
+  return <div style={{position: "absolute", top: "-60%", bottom: "-60%", left: `${x}%`, width: "28%", transform: "rotate(22deg)", pointerEvents: "none",
+    background: "linear-gradient(90deg, rgba(255,240,180,0) 0%, rgba(255,240,180,.10) 30%, rgba(255,246,210,.32) 50%, rgba(255,240,180,.10) 70%, rgba(255,240,180,0) 100%)"}} />;
 };

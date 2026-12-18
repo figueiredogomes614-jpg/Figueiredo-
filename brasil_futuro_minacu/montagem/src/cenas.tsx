@@ -76,7 +76,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(35.8), null)}
       <Sc a={35.8} b={38.8}>
-        <FundoV><Numero ate={2} at={r(35.8)} dur={0.5} sufixo="ª" sub="maior reserva do planeta" size={300} /></FundoV>
+        <FundoV><Numero ate={2} at={r(35.8)} dur={0.5} sufixo="ª" sub="maior reserva do planeta" size={300} caixa /></FundoV>
         <Flash at={r(35.8)} color="#fff3c4" />
       </Sc>
       {(r = rr(38.8), null)}
@@ -281,7 +281,7 @@ export const Cenas: React.FC = () => {
       {(r = rr(267.44), null)}
       <Sc a={267.44} b={273.88}>
         <Ja ate={r(272.9)}><Tabela rarasAt={r(267.44)} ouro={[{s: "Tb", at: r(267.6)}]} apagaOutras={r(267.6)} /></Ja>
-        <De de={r(272.9)}><FundoV><Numero ate={2000} at={r(272.98)} dur={0.9} prefixo="+US$ " sub="por quilo de térbio · preço mínimo do contrato" size={170} /></FundoV></De>
+        <De de={r(272.9)}><FundoV><Numero ate={2000} at={r(272.98)} dur={0.9} prefixo="+US$ " sub="por quilo de térbio · preço mínimo do contrato" size={170} caixa /></FundoV></De>
       </Sc>
       {(r = rr(273.88), null)}
       <Sc a={273.88} b={283.5}>
@@ -339,7 +339,7 @@ export const Cenas: React.FC = () => {
       {(r = rr(337.3), null)}
       <Sc a={337.3} b={348.24}>
         <FundoV>
-          <Ja ate={r(344.6)}><Numero ate={750} at={r(337.34)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="do Departamento de Guerra dos EUA" size={150} w={1100} caixa /></Ja>
+          <Ja ate={r(344.6)}><Numero ate={750} at={r(337.34)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="do Departamento de Guerra dos EUA" size={180} w={1100} caixa /></Ja>
           <De de={r(344.6)}><Itens y={H * 0.36} itens={[{t: "ACORDO DE 15 ANOS", at: r(344.68)}, {t: "100% DA 1ª FASE", at: r(345.96)}]} size={70} /></De>
         </FundoV>
         <Janela at={r(337.6)} ate={r(344.6)} v="videos/mineracao1.mp4" vde={51.6} leg="Comprar toda a produção" cred="Imagem ilustrativa" y={260} />
@@ -351,7 +351,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(354.7), null)}
       <Sc a={354.7} b={364.7}>
-        <FundoV><Tag t="Agência de financiamento dos EUA" x={W * 0.05} y={H * 0.13} at={r(355.6)} size={44} /><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo para ampliar a mina" size={150} w={1100} caixa /></FundoV>
+        <FundoV><Tag t="Agência de financiamento dos EUA" x={W * 0.05} y={H * 0.13} at={r(355.6)} size={44} /><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo para ampliar a mina" size={180} w={1100} caixa /></FundoV>
         <Janela at={r(357.0)} v="videos/usina1.mp4" vde={59.3} leg="Ampliar a mina" cred="Imagem ilustrativa" y={260} />
       </Sc>
       {BOT(356.0)}
@@ -359,7 +359,7 @@ export const Cenas: React.FC = () => {
       <Sc a={364.7} b={382.4}>
         <FundoV>
           <Ja ate={r(374.7)}><Faixa t="20 DE ABRIL DE 2026" sub="USA Rare Earth fecha acordo para comprar a Serra Verde" at={r(365.94)} y={H * 0.45} size={80} w={1100} /></Ja>
-          <De de={r(374.82)}><Numero de={0} ate={2.8} dec={1} at={r(376.58)} dur={1.0} prefixo="US$ " sufixo=" bi" sub="parte em dinheiro, parte em ações" size={150} w={1100} caixa /></De>
+          <De de={r(374.82)}><Numero de={0} ate={2.8} dec={1} at={r(376.58)} dur={1.0} prefixo="US$ " sufixo=" bi" sub="parte em dinheiro, parte em ações" size={180} w={1100} caixa /></De>
         </FundoV>
         <Janela at={r(366.2)} ate={r(372.6)} v="videos/usina1.mp4" vde={0} leg="Usina de beneficiamento" cred="Imagem ilustrativa" y={260} />
         <Janela at={r(372.9)} v="videos/serra_verde.mp4" vde={2} leg="Serra Verde · Minaçu (GO)" cred={CRED_SV} y={260} />

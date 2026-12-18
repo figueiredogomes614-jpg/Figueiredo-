@@ -1,7 +1,7 @@
 /* Componentes 2D do documentário do submarino */
 import React, {useContext} from "react";
 import {AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig, Easing, staticFile} from "remotion";
-import {MONT, f, useDims} from "./lib";
+import {MONT, f, useDims, BrilhoQuadro} from "./lib";
 import {COR, Ctx} from "./geo";
 import {VideoSeguro} from "./videos";
 
@@ -15,7 +15,8 @@ export const Faixa: React.FC<{t: string; sub?: string; at?: number; y?: number; 
   const g = interpolate(fr, [0, 10], [0, 1], clamp);
   return (
     <div style={{position: "absolute", top: y ?? H * 0.5, left: 0, ...(w ? {width: w} : {right: 0}), display: "flex", justifyContent: "center", transform: `translateY(-50%) translateY(${(1 - g) * 26}px)`, opacity: g}}>
-      <div style={{background: "rgba(5,32,23,.78)", borderRadius: 18, padding: "18px 44px 22px", textAlign: "center", maxWidth: w ? w - 100 : 1700, boxShadow: "0 18px 60px rgba(0,0,0,.35)"}}>
+      <div style={{background: "linear-gradient(135deg, rgba(31,115,81,.92) 0%, rgba(13,74,51,.9) 45%, rgba(7,42,30,.92) 100%)", border: `3px solid ${COR.ouro}`, borderRadius: 14, padding: "18px 44px 22px", textAlign: "center", maxWidth: w ? w - 100 : 1700, boxShadow: "0 18px 60px rgba(0,0,0,.35)", position: "relative", overflow: "hidden"}}>
+        <BrilhoQuadro at={at} />
         <div style={{fontFamily: MONT, fontWeight: 900, fontSize: size, color: cor, lineHeight: 1.05, letterSpacing: -1}}>{t}</div>
         {sub && <div style={{marginTop: 12, fontFamily: MONT, fontWeight: 800, fontSize: size * 0.4, color: COR.ouro, letterSpacing: 4, textTransform: "uppercase"}}>{sub}</div>}
       </div>
