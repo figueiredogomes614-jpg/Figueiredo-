@@ -1,3 +1,8 @@
 referencia/*.mov
 referencia/folhas/
 audio/**/*.wav
+montagem/node_modules/
+montagem/out/
+montagem/public/audio/narracao.wav
+montagem/public/musica/
+audio/musicas/

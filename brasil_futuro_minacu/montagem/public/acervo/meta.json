@@ -1,0 +1,74 @@
+{
+ "nautilus": {
+  "arq": "nautilus.jpg",
+  "lic": "CC0",
+  "autor": "?",
+  "nome": "USS Nautilus (SSN-571) underway at sea in June 1965.jpg"
+ },
+ "camisa": {
+  "arq": "camisa.jpg",
+  "lic": "CC-BY-SA-3.0",
+  "autor": "?",
+  "nome": "Glowing gas mantle.jpg"
+ },
+ "guarapari": {
+  "arq": "guarapari.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "?",
+  "nome": "PRAIA DA AREIA PRETA EM GUARAPARI ES.jpg"
+ },
+ "monazita_areia": {
+  "arq": "monazita_areia.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "?",
+  "nome": "Monazite sand.PNG"
+ },
+ "ima_esferas": {
+  "arq": "ima_esferas.jpg",
+  "lic": "CC0",
+  "autor": "?",
+  "nome": "Neodymium magnet lifting spheres.jpg"
+ },
+ "ree_oxidos": {
+  "arq": "ree_oxidos.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "?",
+  "nome": "REE-oksider.jpg"
+ },
+ "lago_serra": {
+  "arq": "lago_serra.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "?",
+  "nome": "Por do sol no lago serra da mesa.jpg"
+ },
+ "lago_cana": {
+  "arq": "lago_cana.jpg",
+  "lic": "CC0",
+  "autor": "?",
+  "nome": "Lago-canabrava.jpg"
+ },
+ "amianto": {
+  "arq": "amianto.jpg",
+  "lic": "CC0",
+  "autor": "?",
+  "nome": "White asbestos (Chrysotile).jpg"
+ },
+ "gado": {
+  "arq": "gado.jpg",
+  "lic": "CC-BY-2.0",
+  "autor": "?",
+  "nome": "Nelore cattle Brasil.jpg"
+ },
+ "nautilus2": {
+  "arq": "nautilus2.jpg",
+  "lic": "CC0",
+  "autor": "?",
+  "nome": "US Navy 120120-N-ZZ999-001 In this file photo taken Jan. 21, 1954, the nuclear-powered submarine USS Nautilus (SSN 571) slips into the Thames River.jpg"
+ },
+ "monazita": {
+  "arq": "monazita.jpg",
+  "lic": "CC-BY-SA-3.0",
+  "autor": "?",
+  "nome": "Monazite-48115.jpg"
+ }
+}
