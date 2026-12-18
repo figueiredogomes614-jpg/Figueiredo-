@@ -1,14 +1,27 @@
 # Vídeo 13 — Descrição e tags
 
-## Títulos (escolha 1)
-1. A Rússia perdeu 180 km² perto de Borova, e Moscou não fala disso
-2. O corredor russo no rio Oskil está sendo cortado: o mapa de Borova
-3. Borova: a "vitória" russa que foi filmada a 26 km de distância
+## Títulos (escolha 1; o 1º combina com a capa "CONQUISTA HISTÓRICA")
+1. A Ucrânia retomou 180 km² e Moscou ficou em silêncio
+2. A Rússia anunciou vitória em Borova. O mapa mostra o contrário
+3. O corredor russo até o rio Oskil está sendo cortado
+4. 180 km² desde setembro: o avanço ucraniano que a Rússia não comenta
+5. A Rússia perde terreno em Borova e responde com vídeo encenado
+
+Por que funcionam: número concreto (180 km²), conflito (Ucrânia × Moscou), contraste ("anunciou vitória… o mapa mostra o contrário") e algo escondido ("ficou em silêncio", "não comenta"). Todos são verdadeiros e estão no vídeo: nada de "Rússia em colapso" nem "cerco" (o cerco não foi confirmado), que dão clique mas derrubam a confiança e a retenção.
 
 ## Descrição
-Entre Borova e Lyman, cerca de 180 km² voltaram para a Ucrânia desde setembro, segundo a nossa comparação de dois retratos do DeepState (01/09 e 15/12/2026). Neste vídeo mostramos no mapa onde o corredor russo até o rio Oskil está sendo cortado, por que o comando russo não mandou reforço para Borova e como uma "captura" de Borova foi encenada a 26 km dali.
+Desde setembro, 180 km² voltaram para a Ucrânia perto de Borova, e os boletins russos não disseram uma palavra.
 
-Quer acompanhar o front pelo mapa todo dia? Se inscreve e ativa o sininho.
+Comparamos o mapa do DeepState de 1º de setembro com o de 15 de dezembro de 2026, vila por vila. Neste vídeo você vê no mapa:
+▸ onde o corredor russo até o rio Oskil está sendo cortado (só 0,8 a 1 km de largura, segundo o analista Kostiantyn Mashovets);
+▸ as vilas que o DeepState já confirma como ucranianas: Serédnie, Kolodiázi e Nove;
+▸ por que o comando russo não mandou reforço;
+▸ a "vitória" russa em Borova que foi filmada a 26 km de distância.
+
+E no fim: o que pode acontecer se as duas pontas ucranianas no rio Oskil se encontrarem.
+
+Quer ver o front no mapa toda semana, sempre com as fontes? Se inscreve e ativa o sininho. 🔔
+Comenta aí: a Ucrânia fecha o corredor russo até o Oskil antes do fim do inverno?
 
 00:00 180 km² de volta para a Ucrânia
 01:10 Borova e o rio Oskil
