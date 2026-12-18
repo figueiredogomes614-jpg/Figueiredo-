@@ -1,4 +1,4 @@
-# Roteiro visual — Minaçu (Brasil do Futuro, ~11–12 min)
+# Roteiro visual — Minaçu (Brasil do Futuro, ~15 min)
 
 Narração completa: `narracao_para_copiar.txt` · Fontes: `fontes.md` · Títulos: `titulos.md`
 
@@ -37,7 +37,16 @@ Narração completa: `narracao_para_copiar.txt` · Fontes: `fontes.md` · Títul
 - Barras: reserva China 44 × Brasil 21; produção 270.000 × 2.000.
 - Botão de inscrição ~3:30 e ~7:00 (trecho de vídeo limpo).
 
-**Cap. 4 — Do ouro de Goiás ao ímã (8:45–fim)**
+**Cap. 2 (novo bloco) — Da argila ao ímã (~4:30–5:45)**
+- MARCA 4 (corte 3D/2D em sequência): lavagem → carbonato → fileira de tanques de separação → metal → liga → pó → prensa com campo magnético → forno → capa de níquel → ímã. Preço subindo num contador dourado a cada etapa.
+
+**Cap. 4 — Quando o mundo buscava terra rara no Brasil (~10:00–12:00)**
+- Mapa: Prado (BA) e Guarapari (ES), setas de navios para a Europa (pinos na palavra).
+- Fotos de época (domínio público): lampião a gás com camisa, praias de areia preta de Guarapari, USS Nautilus (foto da Marinha dos EUA, domínio público).
+- Cartão: "Orquima · São Paulo · anos 1940–50"; foto de Pawel Krumholz se houver livre (senão, tag com nome).
+- MARCA 5 começa aqui: linha do tempo dourada 1885 → 1950 → 2000 → 2024.
+
+**Cap. 5 — Do ouro de Goiás ao ímã (~12:00–fim)**
 - MARCA 5: linha do tempo dourada: ouro de Goiás (século 18) → amianto (1962) → terras raras (2024) → ímã brasileiro (meta 2028).
 - Lagoa Santa (MG): CIT Senai / MagBras.
 - Pergunta final na tela + botão de inscrição.
@@ -50,6 +59,8 @@ Narração completa: `narracao_para_copiar.txt` · Fontes: `fontes.md` · Títul
 | 2:00 | Lago de Serra da Mesa / usina |
 | 4:00 | Mina Pela Ema (Serra Verde) |
 | 9:00 | Assentamentos / córregos da região (opcional) |
-| 9:45 | CIT Senai ITR, Lagoa Santa (MG) |
+| 10:30 | Praias de Prado (BA) e Guarapari (ES) |
+| 11:30 | Orquima, São Paulo (foto de época) |
+| 14:00 | CIT Senai ITR, Lagoa Santa (MG) |
 
 Imagens da BBC NÃO entram (direitos autorais). Fotos da Serra Verde e da USA Rare Earth: só material de divulgação para imprensa, com crédito.

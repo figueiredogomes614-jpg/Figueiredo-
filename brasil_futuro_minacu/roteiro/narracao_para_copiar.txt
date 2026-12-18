@@ -3,12 +3,12 @@ Guia de voz: mesma voz e mesma configuração em TODAS as partes, tom constante.
 Tom: documentário calmo e firme, com orgulho contido. Nada de tom de alerta.
 Ritmo: cerca de 150 palavras por minuto. Pausa de meio segundo antes de cada número grande.
 Ênfase: palavras em MAIÚSCULAS levam um pouco mais de força.
-Pronúncia: Minaçu (mi-na-SSÚ) · neodímio (ne-o-DÍ-mio) · praseodímio (pra-ze-o-DÍ-mio) · disprósio (dis-PRÓ-zio) · térbio (TÉR-bio) · Pela Ema (PÊ-la Ê-ma) · USA Rare Earth (iú-és-êi rér érth).
+Pronúncia: Minaçu (mi-na-SSÚ) · neodímio (ne-o-DÍ-mio) · praseodímio (pra-ze-o-DÍ-mio) · disprósio (dis-PRÓ-zio) · térbio (TÉR-bio) · Pela Ema (PÊ-la Ê-ma) · Auer von Welsbach (Áuer fon Vélsbar) · Pawel Krumholz (Pável Krúmrolts) · Guarapari (gua-ra-pa-RI) · USA Rare Earth (iú-és-êi rér érth).
 Os marcadores entre colchetes NÃO são lidos.
 
 NARRAÇÃO
 
-[PARTE 1 de 4 — 2.386 caracteres]
+[PARTE 1 de 5 — 2.597 caracteres]
 
 [CAPÍTULO 1 — A cidade que quase parou]
 
@@ -38,9 +38,9 @@ A resposta estava a poucos quilômetros do centro, numa argila avermelhada que, 
 
 Terras raras são um grupo de dezessete elementos químicos. O nome engana: elas aparecem em vários lugares da crosta da Terra. O difícil é achar em quantidade que valha a pena e, principalmente, separar um elemento do outro.
 
-[PARTE 2 de 4 — 2.542 caracteres]
-
 Quatro deles valem ouro para a indústria. Neodímio, praseodímio, disprósio e térbio. Com eles se faz o ímã mais forte que existe, do tamanho de uma moeda, capaz de segurar um peso muitas vezes maior que o dele.
+
+[PARTE 2 de 5 — 2.598 caracteres]
 
 Esse ímã está no seu celular, no fone de ouvido, no motor do carro elétrico e no gerador da turbina eólica. Está também em radares, drones e mísseis. Quem controla o ímã controla uma parte grande da economia deste século.
 
@@ -52,6 +52,16 @@ Esse tipo de depósito é comum no sul da China, e é de lá que sai a maior par
 
 A empresa que explora Pela Ema se chama Serra Verde. Foram quase catorze anos entre as primeiras pesquisas e a mina funcionando. A produção comercial começou em janeiro de dois mil e vinte e quatro, e a empresa afirma ser a única produtora em grande escala, fora da Ásia, dos quatro elementos que vão no ímã.
 
+Do chão até o motor, o caminho é longo. Vale acompanhar passo a passo, porque o dinheiro de verdade mora nele.
+
+Primeiro, a argila é lavada, e a água que escorre leva junto os elementos. Eles são recolhidos e viram um pó, o carbonato misto. É esse pó que sai de Minaçu.
+
+O segundo passo é o mais difícil de toda essa indústria: separar um elemento do outro. Quimicamente eles são quase iguais, feito irmãos gêmeos. A separação usa centenas de tanques em fila, e em cada um a mistura sai um tiquinho mais pura.
+
+Depois, cada óxido separado vira metal. O neodímio é derretido junto com ferro e boro e forma uma liga. Essa liga é moída até ficar mais fina que farinha, prensada dentro de um campo magnético para os grãos apontarem todos para o mesmo lado, e assada num forno até virar um bloco duro. O bloco é cortado, ganha uma capa de níquel para não enferrujar e, só no fim, é magnetizado.
+
+A cada etapa o preço sobe. O quilo do pó que sai da mina vale uma pequena parte do quilo do ímã pronto.
+
 A meta da primeira fase é chegar a quatro mil toneladas de óxidos de terras raras por ano no segundo trimestre de dois mil e vinte e sete. Parece pouco perto de uma safra de soja. Só que cada quilo de térbio, no contrato que a gente vai ver daqui a pouco, tem preço mínimo de mais de dois mil dólares.
 
 Por muito tempo, quem comprava o concentrado de Minaçu eram clientes chineses. Em dezembro de dois mil e vinte e cinco, a Serra Verde decidiu encerrar esses contratos antes do prazo.
@@ -60,6 +70,8 @@ E o motivo está do outro lado do mundo.
 
 [CAPÍTULO 3 — O mundo de olho em Goiás]
 
+[PARTE 3 de 5 — 2.561 caracteres]
+
 Segundo o Serviço Geológico dos Estados Unidos, a China tirou do chão perto de setenta por cento desse minério no planeta em dois mil e vinte e cinco. Na separação e no refino, a fatia chinesa chega perto de noventa por cento, segundo a Agência Internacional de Energia.
 
 Em abril de dois mil e vinte e cinco, Pequim apertou o controle sobre a exportação de sete terras raras, entre elas o disprósio e o térbio. Seis meses depois, ampliou a lista. Um mês mais tarde, suspendeu parte das novas regras por um ano, mas as de abril continuam valendo.
@@ -67,8 +79,6 @@ Em abril de dois mil e vinte e cinco, Pequim apertou o controle sobre a exporta�
 Pra uma fábrica de carro na Alemanha ou de caça nos Estados Unidos, isso acendeu a luz vermelha. Sem ímã, a linha de montagem para.
 
 Foi aí que os americanos olharam pro cerrado.
-
-[PARTE 3 de 4 — 2.337 caracteres]
 
 O Departamento de Guerra dos Estados Unidos colocou setecentos e cinquenta milhões de dólares numa empresa criada só pra comprar a produção de Minaçu. O acordo é de quinze anos e cobre cem por cento da primeira fase. Pela primeira vez no mercado, segundo a empresa, um contrato desses garante preço mínimo para o disprósio e o térbio.
 
@@ -86,17 +96,37 @@ O Brasil também percebeu o valor do que tem. Em dezembro de dois mil e vinte e 
 
 Tem um número do próprio governo americano que mostra o tamanho da chance. A China tem quarenta e quatro milhões de toneladas de reservas. O Brasil tem VINTE E UM milhões, quase metade.
 
+[PARTE 4 de 5 — 2.220 caracteres]
+
 Mas no ano passado, para cada tonelada que o Brasil tirou do chão, a China tirou cento e trinta e cinco.
 
 O tesouro está aqui. A produção ainda está engatinhando.
 
-[CAPÍTULO 4 — Do ouro de Goiás ao ímã]
+[CAPÍTULO 4 — Quando o mundo buscava terra rara no Brasil]
+
+Só que nem sempre foi assim. Teve uma época em que o mundo vinha buscar terras raras nas praias brasileiras.
+
+Por volta de mil oitocentos e oitenta e cinco, navios começaram a sair de Prado, no sul da Bahia, carregados de uma areia escura da beira do mar. Era a monazita, um mineral cheio de terras raras e de tório.
+
+O destino era a Europa. O químico austríaco Carl Auer von Welsbach tinha inventado a camisa do lampião a gás, aquela redinha que brilha quando esquenta, e ela precisava do tório. Antes da luz elétrica chegar às casas, foram vendidas bilhões dessas camisas pelo mundo.
+
+Pouco depois, a mesma areia preta apareceu em Guarapari, no Espírito Santo. Até a Primeira Guerra Mundial, o Brasil tirava de três a quatro mil toneladas de monazita por ano e chegou a liderar o fornecimento mundial, até ser passado pela Índia. Quase todo o lucro, porém, ficava com quem comprava lá fora.
+
+A parte que mais me orgulha veio depois. Em São Paulo, uma empresa chamada Orquima, dirigida pelo químico Pawel Krumholz, aprendeu a separar esses elementos com altíssima pureza. Nas décadas de quarenta e cinquenta, ela virou a principal produtora do mundo de óxido de európio puro. E esse európio feito no Brasil foi usado nas barras que controlavam o reator do Nautilus, o primeiro submarino nuclear dos Estados Unidos.
+
+A separação, essa etapa que hoje quase só a China domina, uma fábrica paulista fazia setenta anos atrás.
+
+Como a monazita também carrega tório e urânio, o governo passou a tratar o mineral como material nuclear, e essa indústria foi encolhendo até parar. No começo dos anos dois mil, a produção estatal foi desativada.
+
+Ou seja, o Brasil não está aprendendo do zero. Está retomando um conhecimento que já teve.
+
+[CAPÍTULO 5 — Do ouro de Goiás ao ímã]
 
 Goiás já viveu isso antes. Há trezentos anos, o ouro trouxe os bandeirantes e fez nascer as primeiras vilas do estado. Depois vieram os ciclos do gado, da soja e do amianto. Em cada um deles, a riqueza saiu do chão goiano e foi transformada em outro lugar.
 
 A pergunta que Minaçu faz agora é se o ciclo das terras raras vai ser diferente.
 
-[PARTE 4 de 4 — 2.589 caracteres]
+[PARTE 5 de 5 — 2.591 caracteres]
 
 Em Minaçu, o movimento já mudou. Segundo a reportagem da BBC News Brasil, um terreno que custava trinta mil reais hoje sai por cinquenta, sessenta mil. Uma escola que estava fechada reabriu em dois mil e vinte e quatro e já tem trezentos alunos. Pelas contas do prefeito, perto de duas mil pessoas trabalham na mina e nas empresas que prestam serviço a ela. Jovens cujo pai e avô trabalharam no amianto agora fazem curso técnico pensando nas terras raras. Moradores de assentamentos vizinhos pedem atenção com os córregos e com a terra, e uma fiscalização ambiental apontou desmatamento sem autorização. A Serra Verde diz que leva a sério qualquer impacto e trabalha com as autoridades para reduzir os problemas.
 
