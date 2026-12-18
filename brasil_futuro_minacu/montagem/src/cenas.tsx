@@ -374,7 +374,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(437.54), null)}
       <Sc a={437.54} b={457.02}>
-        <Pilha reservaAt={[r(443.86), r(447.84)]} at={r(451.1)} />
+        <Pilha reservaAt={[r(443.86), r(447.84)]} at={r(451.1)} vagaoAt={r(438.0)} />
         <Ja ate={r(443.7)}>{TG("Números do governo americano (USGS)", r(437.6))}</Ja>
       </Sc>
       {(r = rr(457.02), null)}

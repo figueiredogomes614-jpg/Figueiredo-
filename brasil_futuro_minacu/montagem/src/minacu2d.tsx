@@ -245,7 +245,107 @@ export const DuasRoscas: React.FC<{a: {pct: number; at: number; rot: string; sub
 };
 
 /** 1 bloco (Brasil) × 135 blocos (China) */
-export const Pilha: React.FC<{reservaAt: [number, number]; at: number}> = ({reservaAt, at}) => {
+
+/** Estrela de 5 pontas (SVG path) */
+const estrela = (cx: number, cy: number, R: number, rot = 0) => {
+  const pts: string[] = [];
+  for (let i = 0; i < 10; i++) {
+    const r = i % 2 ? R * 0.38 : R, a = -Math.PI / 2 + rot + (i * Math.PI) / 5;
+    pts.push(`${cx + r * Math.cos(a)},${cy + r * Math.sin(a)}`);
+  }
+  return pts.join(" ");
+};
+const BandeiraCN: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h} fill="#DE2910" />
+    <polygon points={estrela(w * 0.17, h * 0.25, h * 0.15)} fill="#FFDE00" />
+    {[[0.33, 0.1], [0.4, 0.2], [0.4, 0.35], [0.33, 0.45]].map(([x, y], i) => <polygon key={i} points={estrela(w * x, h * y, h * 0.05, i * 0.4)} fill="#FFDE00" />)}
+  </g>
+);
+const BandeiraBR: React.FC<{w: number; h: number}> = ({w, h}) => (
+  <g>
+    <rect width={w} height={h} fill="#009C3B" />
+    <polygon points={`${w * 0.5},${h * 0.09} ${w * 0.92},${h * 0.5} ${w * 0.5},${h * 0.91} ${w * 0.08},${h * 0.5}`} fill="#FFDF00" />
+    <circle cx={w * 0.5} cy={h * 0.5} r={h * 0.25} fill="#002776" />
+    <path d={`M ${w * 0.5 - h * 0.25} ${h * 0.47} Q ${w * 0.5} ${h * 0.36} ${w * 0.5 + h * 0.25} ${h * 0.55}`} stroke="white" strokeWidth={h * 0.05} fill="none" />
+  </g>
+);
+
+/** Vagão de mina com bandeira, entra rolando pelo trilho e enche de minério */
+const Vagao: React.FC<{cx: number; entra: number; enche: number; v: number; max: number; pais: "cn" | "br"; rot: string; cor: string}> = ({cx, entra, enche, v, max, pais, rot, cor}) => {
+  const fr = useCurrentFrame();
+  const BW = 470, BH = 190, TOP = 560, RODA = 40;
+  const pe = prog(fr, entra, 1.7, Easing.out(Easing.cubic));
+  const dx = (1 - pe) * -1500;
+  const giro = (dx / RODA) * (180 / Math.PI);
+  const Hm = 220 * (v / max);
+  const pf = prog(fr, enche, 1.6, Easing.inOut(Easing.cubic));
+  const pedras = Array.from({length: Math.round(150 * Math.sqrt(v / max))}, (_, i) => {
+    const u = random(`${pais}u${i}`) * 2 - 1;
+    const lim = Hm * Math.pow(Math.max(0, 1 - u * u), 0.75);
+    const hy = random(`${pais}y${i}`);
+    return {x: u * (BW / 2 - 30), y: -hy * lim, r: 22 + random(`${pais}r${i}`) * 16, ord: hy, c: random(`${pais}c${i}`), k: i};
+  }).sort((a, b) => a.ord - b.ord);
+  const num = Math.round(v * pf);
+  return (
+    <div style={{position: "absolute", left: cx - BW / 2 - 40 + dx, top: 0, width: BW + 80, height: 1080}}>
+      <svg width={BW + 80} height={1080} style={{position: "absolute", left: 0, top: 0, overflow: "visible"}}>
+        <defs>
+          <linearGradient id={`aco${pais}`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6b7277" /><stop offset="0.5" stopColor="#3d4347" /><stop offset="1" stopColor="#24282b" />
+          </linearGradient>
+        </defs>
+        <g transform={`translate(${BW / 2 + 40}, ${TOP})`}>
+          <polygon points={Array.from({length: 41}, (_, j) => {
+            const u = j / 20 - 1, lim = Hm * Math.pow(Math.max(0, 1 - u * u), 0.75) * Math.min(1, pf * 1.1);
+            return `${u * (BW / 2 - 10)},${-lim + 10}`;
+          }).join(" ")} fill="#55595c" stroke="#2a2d2f" strokeWidth={3} />
+          {pedras.map((p) => {
+            const vis = interpolate(pf, [p.ord * 0.85, p.ord * 0.85 + 0.15], [0, 1], clamp);
+            if (vis <= 0) return null;
+            const queda = (1 - vis) * -60;
+            const tons = ["#8a8f93", "#6d7276", "#a3a7aa", "#5b5f62", "#7c7f80"];
+            const fill = p.c > 0.9 ? OURO2 : tons[Math.floor(p.c * 5) % 5];
+            const pts = Array.from({length: 6}, (_, j) => {
+              const a = (j / 6) * Math.PI * 2 + p.k, rr = p.r * (0.75 + random(`${pais}p${p.k}${j}`) * 0.4);
+              return `${p.x + rr * Math.cos(a)},${p.y + queda + rr * Math.sin(a) * 0.8}`;
+            }).join(" ");
+            return <polygon key={p.k} points={pts} fill={fill} stroke="#2a2d2f" strokeWidth={2} opacity={vis} />;
+          })}
+          <polygon points={`${-BW / 2},0 ${BW / 2},0 ${BW / 2 - 45},${BH} ${-BW / 2 + 45},${BH}`} fill={`url(#aco${pais})`} stroke="#1a1d1f" strokeWidth={5} />
+          <rect x={-BW / 2 - 10} y={-8} width={BW + 20} height={18} rx={6} fill="#555b5f" stroke="#1a1d1f" strokeWidth={4} />
+          {[-1, 1].map((sx) => [30, 160].map((yy) => <circle key={`${sx}${yy}`} cx={sx * (BW / 2 - 40 - yy * 0.2)} cy={yy} r={6} fill="#9aa0a4" />))}
+          <g transform={`translate(${-110}, ${35})`}>
+            <rect x={-6} y={-6} width={232} height={150} rx={6} fill="#1a1d1f" />
+            {pais === "cn" ? <BandeiraCN w={220} h={138} /> : <BandeiraBR w={220} h={138} />}
+          </g>
+          {[-BW / 2 + 95, BW / 2 - 95].map((wx) => (
+            <g key={wx} transform={`translate(${wx}, ${BH + 18}) rotate(${giro})`}>
+              <circle r={RODA} fill="#2b2f31" stroke="#111" strokeWidth={6} />
+              <circle r={RODA * 0.35} fill="#7d8387" />
+              {[0, 60, 120].map((a) => <rect key={a} x={-RODA * 0.9} y={-4} width={RODA * 1.8} height={8} fill="#555b5f" transform={`rotate(${a})`} />)}
+            </g>
+          ))}
+        </g>
+      </svg>
+      <div style={{position: "absolute", left: 0, width: BW + 80, top: TOP - Hm - 140, textAlign: "center", opacity: prog(fr, enche, 0.4)}}>
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 64, color: cor, textShadow: "0 4px 14px rgba(0,0,0,.6)"}}>{num} milhões de t</div>
+        <div style={{fontFamily: MONT, fontWeight: 800, fontSize: 36, color: "white", letterSpacing: 3}}>{rot}</div>
+      </div>
+    </div>
+  );
+};
+
+/** Trilho atravessando a tela */
+const Trilho: React.FC = () => (
+  <svg width={1920} height={1080} style={{position: "absolute", left: 0, top: 0}}>
+    {Array.from({length: 26}, (_, i) => <rect key={i} x={i * 76 - 10} y={808} width={44} height={26} rx={3} fill="#3b2a1a" opacity={0.9} />)}
+    <rect x={0} y={796} width={1920} height={12} fill="#9aa0a4" />
+    <rect x={0} y={806} width={1920} height={5} fill="#4a4f52" />
+  </svg>
+);
+
+export const Pilha: React.FC<{reservaAt: [number, number]; at: number; vagaoAt?: number}> = ({reservaAt, at, vagaoAt = 0.3}) => {
   const fr = useCurrentFrame();
   const {fps} = useVideoConfig();
   const barra = (v: number, atb: number, y: number, rot: string, cor: string, txt: string) => {
@@ -268,8 +368,9 @@ export const Pilha: React.FC<{reservaAt: [number, number]; at: number}> = ({rese
         {fase2 ? "PRODUÇÃO EM 2025" : "RESERVAS DE TERRAS RARAS"}
       </div>
       {!fase2 && <>
-        {barra(44, reservaAt[0], 290, "🇨🇳 CHINA", VERM, "44 mi t")}
-        {barra(21, reservaAt[1], 560, "🇧🇷 BRASIL", OURO, "21 mi t")}
+        <Trilho />
+        <Vagao cx={640} entra={vagaoAt} enche={reservaAt[0]} v={44} max={44} pais="cn" rot="CHINA" cor={VERM} />
+        <Vagao cx={1300} entra={vagaoAt + 0.9} enche={reservaAt[1]} v={21} max={44} pais="br" rot="BRASIL" cor={OURO} />
       </>}
       {fase2 && <div style={{opacity: g2}}>
         <div style={{position: "absolute", left: 200, top: 250, textAlign: "center", width: 300}}>
