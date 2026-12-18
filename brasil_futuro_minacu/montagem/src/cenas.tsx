@@ -55,16 +55,16 @@ export const Cenas: React.FC = () => {
         <Desce camadas={["brasil", "goias", "lagos", "minacu"]} path={[
           {t: 0, lat: -14, lon: -52, span: 60}, {t: 2.6, lat: -14.2, lon: -48.6, span: 12}, {t: 5.2, lat: -13.6, lon: -48.35, span: 1.6}, {t: 7.6, lat: -13.51, lon: -48.33, span: 0.5}, {t: 11.5, lat: -13.51, lon: -48.33, span: 0.42}]}>
           <Pin p={CID} at={r(15.98)} t="Minaçu" sub="norte de Goiás" />
-          <PinCartao p={CID} at={r(16.2)} img="acervo/minacu1.jpg" leg="Minaçu (GO)" cred="Foto: EditorGoiano (CC BY-SA 4.0) / Wikimedia Commons" canto="nw" />
+          <PinCartao p={CID} at={r(16.2)} img="acervo/minacu_serra.jpg" leg="Serra do Luizão · Minaçu (GO)" cred="Foto: CHOliverMinacu (CC BY 3.0) / Wikimedia Commons" canto="nw" />
         </Desce>
         <De de={r(16.98)}><Ja ate={r(21.9)}>{TG("27 mil habitantes · 500 km de Goiânia", r(16.98))}</Ja></De>
         <De de={r(22.0)}>{TG("“Os dias contados”", r(22.06), "há poucos anos")}</De>
       </Sc>
       {(r = rr(26.6), null)}
       <Sc a={26.6} b={32.14}>
-        <Mosaico cred="Fotos: Wikimedia Commons (licenças livres)" itens={[
-          {img: "acervo/carro_eletrico.jpg", leg: "Carro elétrico", at: r(26.78)},
-          {img: "acervo/turbina.jpg", leg: "Turbina de vento", at: r(28.42)},
+        <Mosaico cred="Fotos: José Cruz/Agência Brasil (CC BY 3.0 BR) · USFWS e US Navy (domínio público)" itens={[
+          {img: "acervo/carro_e1.jpg", leg: "Carro elétrico", at: r(26.78)},
+          {img: "acervo/turbina3.jpg", leg: "Turbina de vento", at: r(28.42)},
           {img: "acervo/missil.jpg", leg: "Míssil", at: r(30.98)}]} />
       </Sc>
       {(r = rr(32.14), null)}
@@ -106,7 +106,7 @@ export const Cenas: React.FC = () => {
       <Sc a={54.66} b={63.16}>
         <Geo m="minacu" cams={[{t: 0, lat: -13.525, lon: -48.235, z: 3.6}, {t: 8.5, lat: -13.525, lon: -48.235, z: 4.4}]}>
           <Pin p={CID} at={r(55.0)} t="Minaçu" />
-          <PinCartao p={CID} at={r(55.3)} img="acervo/minacu1.jpg" leg="Minaçu (GO)" cred="Foto: EditorGoiano (CC BY-SA 4.0) / Wikimedia Commons" canto="ne" />
+          <PinCartao p={CID} at={r(55.3)} img="acervo/lago_cana.jpg" leg="Lago de Cana Brava · Minaçu" cred="Foto: EditorGoiano (CC0) / Wikimedia Commons" canto="ne" />
         </Geo>
         <De de={r(58.42)}><Faixa t="MINA + AÇU" sub="“açu”: grande, em tupi" at={r(58.42)} y={H * 0.8} size={110} /></De>
       </Sc>
@@ -125,7 +125,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(78.84), null)}
       <Sc a={78.84} b={84.18}>
-        <Ft k="stf" z={[1.02, 1.12]} />
+        <Ft k="stf2" z={[1.02, 1.12]} />
         {TG("2017: STF proíbe o amianto no país", r(79.16))}
       </Sc>
       {(r = rr(84.18), null)}
@@ -156,7 +156,7 @@ export const Cenas: React.FC = () => {
           <Pin p={MESA} at={r(117.84)} t="Lago de Serra da Mesa" lado="e" />
           <Pin p={CANA} at={r(118.6)} t="Lago de Cana Brava" lado="e" />
           <PinCartao p={CANA} at={r(118.9)} ate={r(124.4)} img="acervo/lago_cana.jpg" leg="Lago de Cana Brava" cred="Foto: EditorGoiano (CC0) / Wikimedia Commons" canto="se" />
-          <PinCartao p={MESA} at={r(124.56)} ate={r(131.2)} img="acervo/lago_serra.jpg" leg="Lago de Serra da Mesa" cred="Foto: Robson Romeiro (CC BY-SA 4.0) / Wikimedia Commons" canto="se" />
+          <PinCartao p={MESA} at={r(124.56)} ate={r(131.2)} img="acervo/lago_serra2.jpg" leg="Lago de Serra da Mesa" cred="Foto: Felipe Venâncio (CC BY 2.0) / Wikimedia Commons" canto="se" />
         </Geo>
         <De de={r(120.96)}><Ja ate={r(124.4)}>{TGtop("Serra da Mesa: o maior do Brasil em volume de água", r(120.96))}</Ja></De>
         <De de={r(128.06)}>{TGtop("Mas o turismo sozinho não paga a conta", r(128.06))}</De>
@@ -200,16 +200,16 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(168.36), null)}
       <Sc a={168.36} b={175.66}>
-        <Mosaico4 cred="Fotos: Wikimedia Commons (licenças livres)" itens={[
-          {img: "acervo/celular.jpg", leg: "Celular", at: r(169.56)},
-          {img: "acervo/fone.jpg", leg: "Fone", at: r(170.5)},
-          {img: "acervo/carro_eletrico2.jpg", leg: "Carro elétrico", at: r(171.8)},
-          {img: "acervo/turbina2.jpg", leg: "Turbina eólica", at: r(174.0)}]} />
+        <Mosaico4 cred="Fotos: Tânia Rêgo e Marcelo Camargo/Agência Brasil (CC BY 3.0 BR) · Marcus-richardson (CC BY 4.0) · USFWS (domínio público)" itens={[
+          {img: "acervo/celular2.jpg", leg: "Celular", at: r(169.56)},
+          {img: "acervo/fone2.jpg", leg: "Fone", at: r(170.5)},
+          {img: "acervo/carro_e2.jpg", leg: "Veículo elétrico", at: r(171.8)},
+          {img: "acervo/turbina3.jpg", leg: "Turbina eólica", at: r(174.0)}]} />
       </Sc>
       {(r = rr(175.66), null)}
       <Sc a={175.66} b={183.42}>
-        <Mosaico cred="Fotos: Wikimedia Commons (licenças livres)" itens={[
-          {img: "acervo/radar.jpg", leg: "Radares", at: r(175.8)},
+        <Mosaico cred="Fotos: NASA, US Air Force e US Navy (domínio público)" itens={[
+          {img: "acervo/radar2.jpg", leg: "Radares", at: r(175.8)},
           {img: "acervo/drone.jpg", leg: "Drones", at: r(177.28)},
           {img: "acervo/missil2.jpg", leg: "Mísseis", at: r(177.94)}]} />
         <De de={r(179.0)}><Faixa t="QUEM CONTROLA O ÍMÃ CONTROLA A ECONOMIA DO SÉCULO" at={r(179.0)} y={H * 0.86} size={50} /></De>
@@ -324,8 +324,8 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(324.46), null)}
       <Sc a={324.46} b={331.98}>
-        <Mosaico cred="Fotos: Wikimedia Commons / Força Aérea dos EUA" itens={[
-          {img: "acervo/fabrica_carro.jpg", leg: "Carro · Alemanha", at: r(325.78)},
+        <Mosaico cred="Fotos: Marcelo Camargo/Agência Brasil (CC BY 3.0 BR) · Força Aérea dos EUA (domínio público)" itens={[
+          {img: "acervo/montadora.jpg", leg: "Fábrica de carro", at: r(325.78)},
           {img: "acervo/f35.jpg", leg: "Caça · EUA", at: r(326.64)}]} />
         <Flash at={r(329.26)} color="#ff4040" />
         <De de={r(330.08)}><Faixa t="SEM ÍMÃ, A LINHA DE MONTAGEM PARA" at={r(330.08)} y={H * 0.88} size={60} cor="#ffd0d0" /></De>
@@ -395,7 +395,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(425.0), null)}
       <Sc a={425.0} b={437.54}>
-        <Ft k="bandeira" z={[1.02, 1.12]} />
+        <Ft k="bandeira2" z={[1.02, 1.12]} />
         <Ja ate={r(431.0)}>{TG("Resposta às tarifas americanas", r(428.12))}</Ja>
         <De de={r(431.16)}><Ja ate={r(433.6)}>{TG("Por enquanto: só um estudo, sem decisão", r(431.16))}</Ja></De>
         <De de={r(433.74)}>{TG("A argila virou peso numa negociação entre países", r(433.74))}</De>
@@ -415,7 +415,7 @@ export const Cenas: React.FC = () => {
       {CHI(460.8)}
       {(r = rr(461.0), null)}
       <Sc a={461.0} b={467.1}>
-        <Ft k="guarapari" z={[1.04, 1.12]} />
+        <Ft k="praia" z={[1.04, 1.12]} />
         <Ja ate={r(464.4)}><CapTitulo n={4} t="Quando o mundo buscava terra rara no Brasil" dur={3.4} /></Ja>
         <De de={r(464.5)}>{TG("Nas praias brasileiras", r(464.5))}</De>
       </Sc>
@@ -423,7 +423,6 @@ export const Cenas: React.FC = () => {
       <Sc a={467.1} b={481.0}>
         <Geo m="costa" cams={[{t: 0, lat: -18.5, lon: -39.5, z: 1.0}, {t: 14, lat: -18.3, lon: -39.6, z: 1.25}]}>
           <Pin p={PRADO} at={r(471.94)} t="Prado (BA)" />
-          <PinCartao p={PRADO} at={r(474.86)} img="acervo/monazita_areia.jpg" leg="Areia de monazita" cred="Foto: Wikimedia Commons" canto="se" />
         </Geo>
         <Ja ate={r(476.6)}>{TGtop("Por volta de 1885", r(468.16))}</Ja>
         <De de={r(477.16)}>{TGtop("Monazita: terras raras + tório", r(477.16))}</De>
@@ -443,7 +442,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(494.39), null)}
       <Sc a={494.39} b={500.0}>
-        <Ft k="camisa" z={[1.04, 1.16]} />
+        <Ft k="camisa2" z={[1.0, 1.1]} pos="50% 40%" />
         <De de={r(497.44)}><Faixa t="BILHÕES DE CAMISAS VENDIDAS" sub="antes da luz elétrica chegar às casas" at={r(497.44)} y={H * 0.82} size={64} /></De>
       </Sc>
       {(r = rr(500.0), null)}
@@ -463,7 +462,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(515.72), null)}
       <Sc a={515.72} b={522.3}>
-        <Ft k="monazita" z={[1.04, 1.16]} />
+        <Ft k="monazita2" z={[1.02, 1.12]} />
         <Faixa t="O LUCRO FICAVA LÁ FORA" at={r(516.0)} y={H * 0.82} size={76} />
       </Sc>
       {(r = rr(522.3), null)}
@@ -520,7 +519,7 @@ export const Cenas: React.FC = () => {
       <Sc a={595.94} b={612.4}>
         <Geo m="minacu" cams={[{t: 0, lat: -13.53, lon: -48.216, z: 4.2}, {t: 30, lat: -13.53, lon: -48.214, z: 5.6}]}>
           <Pin p={CID} at={r(596.2)} t="Minaçu hoje" lado="e" />
-          <PinCartao p={CID} at={r(596.5)} img="acervo/minacu2.jpg" leg="Minaçu hoje" cred="Foto: EditorGoiano (CC BY-SA 4.0) / Wikimedia Commons" canto="ne" />
+          <PinCartao p={CID} at={r(596.5)} img="acervo/minacu_furnas.jpg" leg="Vila de Furnas · Minaçu" cred="Foto: PradoJuliano (CC BY 3.0) / Wikimedia Commons" canto="ne" />
         </Geo>
         <De de={r(601.96)}><Ja ate={r(606.8)}>{TG("Terreno: R$ 30 mil → R$ 50 a 60 mil", r(601.96))}</Ja></De>
         <De de={r(606.9)}><Ja ate={r(612.4)}>{TG("Escola reaberta em 2024: 300 alunos", r(606.9))}</Ja></De>
