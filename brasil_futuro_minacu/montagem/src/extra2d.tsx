@@ -1,6 +1,6 @@
 /* Componentes 2D do documentário do submarino */
 import React, {useContext} from "react";
-import {AbsoluteFill, Img, interpolate, spring, useCurrentFrame, useVideoConfig, Easing, staticFile} from "remotion";
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig, Easing, staticFile} from "remotion";
 import {MONT, f, useDims} from "./lib";
 import {COR, Ctx} from "./geo";
 import {VideoSeguro} from "./videos";
@@ -202,5 +202,31 @@ export const Mosaico: React.FC<{itens: {img?: string; txt?: string; leg: string;
       })}
       <div style={{position: "absolute", right: 28, bottom: 20, fontFamily: MONT, fontWeight: 600, fontSize: 19, color: "white", opacity: 0.6}}>{cred}</div>
     </AbsoluteFill>
+  );
+};
+
+/** Janela que abre de lado (sem cobrir o centro): borda dourada, abre como cortina a partir da lateral, legenda e crédito embaixo. */
+export const Janela: React.FC<{at: number; ate?: number; img?: string; v?: string; vde?: number; leg: string; cred: string; lado?: "d" | "e"; y?: number; Wc?: number}> = ({at, ate = 9999, img, v, vde = 0, leg, cred, lado = "d", y = 170, Wc = 720}) => {
+  const fr = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  if (fr < f(at) || fr >= f(ate)) return null;
+  const Hc = Math.round(Wc * 9 / 16);
+  const cx = lado === "d" ? 1920 - Wc - 70 : 70;
+  const sp = spring({frame: fr - f(at), fps, config: {damping: 18, stiffness: 120}});
+  const out = interpolate(fr, [f(ate) - 8, f(ate)], [1, 0], clamp);
+  const k = interpolate(fr - f(at), [0, 30 * 6], [1.0, 1.08], clamp);
+  return (
+    <div style={{position: "absolute", inset: 0, opacity: out}}>
+      <div style={{position: "absolute", left: cx, top: y, width: Wc, height: Hc, borderRadius: 14, overflow: "hidden", border: `5px solid ${COR.ouro}`,
+        boxShadow: "0 24px 70px rgba(0,0,0,.6)", background: "#000", transformOrigin: lado === "d" ? "right center" : "left center",
+        transform: `translateX(${(1 - sp) * (lado === "d" ? 120 : -120)}px) scaleX(${0.05 + 0.95 * sp})`}}>
+        {img && <Img src={staticFile(img)} style={{width: "100%", height: "100%", objectFit: "cover", transform: `scale(${k})`}} />}
+        {v && <Sequence from={f(at)} layout="none"><OffthreadVideo src={staticFile(v)} startFrom={Math.round(vde * fps)} muted style={{width: "100%", height: "100%", objectFit: "cover", transform: `scale(${k})`}} /></Sequence>}
+      </div>
+      <div style={{position: "absolute", left: cx, top: y + Hc + 12, width: Wc, opacity: interpolate(sp, [0.6, 1], [0, 1], clamp), textAlign: lado === "d" ? "right" : "left"}}>
+        <div style={{display: "inline-block", background: "rgba(5,32,23,.88)", padding: "8px 18px", borderRadius: 10, fontFamily: MONT, fontWeight: 900, fontSize: 34, color: "white"}}>{leg}</div>
+        <div style={{fontFamily: MONT, fontWeight: 600, fontSize: 17, color: "white", opacity: 0.75, marginTop: 6, textShadow: "0 1px 4px #000"}}>{cred}</div>
+      </div>
+    </div>
   );
 };

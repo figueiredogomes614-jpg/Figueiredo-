@@ -238,5 +238,17 @@
   "nome": "The Antenna of the AN SPY-1 Radar.JPG",
   "autor_ok": "RoyKabanlit",
   "lic_ok": "CC BY-SA 4.0"
+ },
+ "navio": {
+  "arq": "navio.jpg",
+  "lic": "CC-BY-SA-3.0",
+  "autor": "?",
+  "nome": "Aerial photograph of a cargo ship.jpg"
+ },
+ "navio2": {
+  "arq": "navio2.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "?",
+  "nome": "At Santos, Brazil 2017 097 (cropped).jpg"
  }
 }

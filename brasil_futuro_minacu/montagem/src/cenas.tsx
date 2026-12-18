@@ -2,13 +2,13 @@
    Regras: texto entra na palavra; nunca texto sobre texto; chicote dourado só na troca de capítulo; botão de inscrição 4x (≥2,5 min entre eles). */
 import React from "react";
 import {Sequence} from "remotion";
-import {Geo, Pin, Tag, Rota, GeoTxt, Etapas} from "./geo";
+import {Geo, Pin, Tag, Rota, GeoTxt, Etapas, Credito} from "./geo";
 import {Sc, rr, W, H} from "./tempo";
 import {Numero, Tempo, Ja, De} from "./util";
 import {Ft} from "./fotos";
-import {Faixa, Itens, PinCartao, Mosaico} from "./extra2d";
+import {Faixa, Itens, PinCartao, Mosaico, Janela} from "./extra2d";
 import {Comentario} from "./tunel2d";
-import {f, Flash} from "./lib";
+import {f, Flash, Clip, KB} from "./lib";
 import {BotaoInscrever} from "./BotaoInscrever";
 import {FundoV, Chicote, CapTitulo, Tabela, Argila, Gemeos, DuasRoscas, Pilha, Xis, Brilho, Frio, Desce} from "./minacu2d";
 
@@ -17,6 +17,7 @@ const PE: P = [-13.499, -48.517], SAMA: P = [-13.526, -48.243], CID: P = [-13.53
 const WAS: P = [38.9, -77.04], PEQ: P = [39.9, 116.4], SULCHINA: P = [25.8, 114.9], ALEM: P = [51, 10.4], JAP: P = [36.2, 138.2], CAN: P = [56, -78];
 const PRADO: P = [-17.34, -39.22], GUARA: P = [-20.67, -40.5], HAMB: P = [53.55, 10.0], LAGOA: P = [-19.63, -43.89];
 const MIN: P = [-13.53, -48.22];
+const CRED_SV = "Imagens: Serra Verde (divulgação)";
 const VERM = "#E5484D", AZUL = "#5fb3ff";
 
 const BOT = (de: number) => <Sequence from={f(de)} durationInFrames={180} layout="none"><BotaoInscrever canal="futuro" /></Sequence>;
@@ -31,10 +32,11 @@ export const Cenas: React.FC = () => {
       {/* ================= CAP. 1 (abertura) ================= */}
       {(r = rr(0), null)}
       <Sc a={0} b={8.76}>
-        <Geo m="pelaema" cams={[{t: 0, lat: -13.497, lon: -48.515, z: 4.2}, {t: 8.8, lat: -13.497, lon: -48.505, z: 2.0}]}>
-          <Pin p={PE} at={r(2.8)} t="Norte de Goiás" sub="mina de terras raras" />
-        </Geo>
+        <Clip s="videos/serra_verde.mp4" de={0} z={[1.0, 1.06]} />
+        <Credito t={CRED_SV} />
         <Ja ate={r(2.7)}><Faixa t="OUTUBRO DE 2026" at={r(0.05)} y={H * 0.16} size={96} /></Ja>
+        <De de={r(2.8)}><Ja ate={r(4.2)}>{TG("Norte de Goiás", r(2.8), "mina de terras raras")}</Ja></De>
+        <Janela at={r(3.72)} v="videos/porto.mp4" vde={3} leg="Primeira carga" cred="Vídeo: Filming Cork (CC BY 4.0) / Wikimedia Commons" />
         <De de={r(4.3)}>{TG("Primeira carga em escala comercial", r(4.32))}</De>
       </Sc>
       {(r = rr(8.76), null)}
@@ -226,9 +228,15 @@ export const Cenas: React.FC = () => {
         <De de={r(217.0)}>{TG("Fora da Ásia: muito difícil de achar", r(217.0))}</De>
       </Sc>
       {(r = rr(219.84), null)}
-      <Sc a={219.84} b={238.98}>
-        <Geo m="pelaema" cams={[{t: 0, lat: -13.497, lon: -48.52, z: 1.6}, {t: 19, lat: -13.497, lon: -48.51, z: 2.6}]}>
-          <Pin p={PE} at={r(220.4)} t="Serra Verde" sub="empresa que explora Pela Ema" />
+      <Sc a={219.84} b={225.7}>
+        <Clip s="videos/serra_verde.mp4" de={8.76} z={[1.0, 1.06]} />
+        <Credito t={CRED_SV} />
+        {TG("Serra Verde", r(220.4), "empresa que explora Pela Ema")}
+      </Sc>
+      {(r = rr(225.7), null)}
+      <Sc a={225.7} b={238.98}>
+        <Geo m="pelaema" cams={[{t: 0, lat: -13.497, lon: -48.52, z: 1.9}, {t: 13.3, lat: -13.497, lon: -48.51, z: 2.6}]}>
+          <Pin p={PE} at={r(225.8)} t="Pela Ema" sub="Minaçu (GO)" />
         </Geo>
         <De de={r(224.0)}><Ja ate={r(228.3)}>{TGtop("Quase 14 anos: da pesquisa à mina", r(224.22))}</Ja></De>
         <De de={r(229.94)}><Ja ate={r(233.5)}>{TGtop("Produção comercial: janeiro de 2024", r(229.94))}</Ja></De>
@@ -432,11 +440,19 @@ export const Cenas: React.FC = () => {
         <Faixa t="O LUCRO FICAVA LÁ FORA" at={r(516.0)} y={H * 0.82} size={76} />
       </Sc>
       {(r = rr(522.3), null)}
-      <Sc a={522.3} b={537.9}>
-        <Ft k="ree_oxidos" z={[1.02, 1.14]} />
-        <Ja ate={r(531.5)}>{TG("Orquima · São Paulo", r(524.14), "dirigida pelo químico Pawel Krumholz")}</Ja>
-        <De de={r(526.9)}><Ja ate={r(531.5)}>{TGtop("Separação com altíssima pureza", r(529.0))}</Ja></De>
-        <De de={r(531.6)}>{TGtop("Anos 40 e 50: líder mundial em óxido de európio puro", r(531.6))}</De>
+      <Sc a={522.3} b={524.1}>
+        <Ft k="ree_oxidos" z={[1.02, 1.08]} />
+      </Sc>
+      {(r = rr(524.1), null)}
+      <Sc a={524.1} b={531.5}>
+        <Ft k="krumholz" z={[1.0, 1.1]} pos="50% 30%" />
+        {TG("Orquima · São Paulo", r(524.14), "dirigida pelo químico Pawel Krumholz")}
+        <De de={r(529.0)}>{TGtop("Separação com altíssima pureza", r(529.0))}</De>
+      </Sc>
+      {(r = rr(531.5), null)}
+      <Sc a={531.5} b={537.9}>
+        <Ft k="krumholz_lab" z={[1.0, 1.06]} fit="contain" />
+        {TGtop("Anos 40 e 50: líder mundial em óxido de európio puro", r(531.6))}
       </Sc>
       {(r = rr(537.9), null)}
       <Sc a={537.9} b={546.12}>
@@ -503,19 +519,30 @@ export const Cenas: React.FC = () => {
         {TGtop("Minaçu não está sozinha", r(642.6))}
       </Sc>
       {(r = rr(659.72), null)}
-      <Sc a={659.72} b={675.7}>
-        <Desce camadas={["brasil"]} path={[{t: 0, lat: -16, lon: -46, span: 30}, {t: 6.5, lat: -18.5, lon: -45, span: 13}, {t: 16, lat: -18.5, lon: -45, span: 12}]}>
+      <Sc a={659.72} b={668.9}>
+        <Desce camadas={["brasil"]} path={[{t: 0, lat: -16, lon: -46, span: 30}, {t: 6.5, lat: -18.5, lon: -45, span: 13}, {t: 9.2, lat: -18.5, lon: -45, span: 12.4}]}>
           <Pin p={MIN} at={r(660.0)} t="Goiás" lado="e" />
           <Pin p={LAGOA} at={r(665.9)} t="Lagoa Santa (MG)" sub="Centro de Pesquisa do Senai" />
         </Desce>
-        <De de={r(669.0)}>{TGtop("Linha piloto: quase todo o caminho do ímã", r(670.0))}</De>
+      </Sc>
+      {(r = rr(668.9), null)}
+      <Sc a={668.9} b={671.6}>
+        <Ft k="senai_predio" z={[1.02, 1.08]} pos="50% 55%" />
+        {TG("Centro de Pesquisa do Senai", r(668.95), "Lagoa Santa (MG)")}
+      </Sc>
+      {(r = rr(671.6), null)}
+      <Sc a={671.6} b={675.7}>
+        <Ft k="senai_lab1" z={[1.02, 1.1]} />
+        {TGtop("Linha piloto: quase todo o caminho do ímã", r(671.6))}
       </Sc>
       {(r = rr(675.7), null)}
       <Sc a={675.7} b={688.94}>
-        <FundoV>
+        <KB s="acervo/senai_lab2.jpg" z={[1.04, 1.14]} dark={0.62} />
+        <Credito t="Foto: divulgação / Senai" />
+        <>
           <Ja ate={r(682.1)}><Faixa t="MAGBRAS" sub="WEG à frente · dezenas de empresas e institutos" at={r(676.84)} y={H * 0.45} size={150} /></Ja>
           <De de={r(682.24)}><Numero ate={20} at={r(687.72)} dur={0.6} sufixo=" kg" sub="de carbonato extraído no Brasil, para testes" size={220} /></De>
-        </FundoV>
+        </>
         <De de={r(682.24)}>{TGtop("2026: o primeiro lote brasileiro", r(682.4))}</De>
       </Sc>
       {(r = rr(688.94), null)}
