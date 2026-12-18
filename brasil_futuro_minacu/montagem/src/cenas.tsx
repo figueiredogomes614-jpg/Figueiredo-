@@ -92,7 +92,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(42.78), null)}
       <Sc a={42.78} b={49.24}>
-        <Geo m="minacu" cams={[{t: 0, lat: -13.51, lon: -48.36, z: 1.05}, {t: 6.5, lat: -13.51, lon: -48.33, z: 1.2}]} />
+        <Clip s="videos/mineracao1.mp4" de={45} z={[1.02, 1.1]} />
       </Sc>
       {BOT(43.0)}
 
@@ -119,7 +119,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(70.38), null)}
       <Sc a={70.38} b={78.84}>
-        <Geo m="minacu" cams={[{t: 0, lat: -13.53, lon: -48.22, z: 4.2}, {t: 8.5, lat: -13.53, lon: -48.215, z: 5.0}]} />
+        <Clip s="videos/mineracao1.mp4" de={62.3} z={[1.02, 1.1]} dark={0.25} />
         <Ja ate={r(77.9)}><Itens y={H * 0.3} itens={[{t: "ESTRADA", at: r(71.16)}, {t: "COMÉRCIO", at: r(71.94)}, {t: "ESCOLA", at: r(72.66)}]} /></Ja>
         <De de={r(78.06)}><Faixa t="⚠️ O AMIANTO FAZ MAL À SAÚDE" at={r(78.06)} y={H * 0.5} size={72} cor="#ffd0d0" /></De>
       </Sc>
@@ -130,18 +130,18 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(84.18), null)}
       <Sc a={84.18} b={93.96}>
-        <FundoV>
+        <>{<Clip s="videos/mineracao1.mp4" de={35} z={[1.02, 1.1]} dark={0.6} />}
           <Etapas itens={[{t: "STF proíbe (2017)", at: r(84.3)}, {t: "Goiás: lei só para exportar", at: r(85.4)}, {t: "STF derruba a lei", at: r(88.78)}, {t: "Prazo de 5 anos", at: r(91.66)}]} />
-        </FundoV>
+        </>
       </Sc>
       {(r = rr(93.96), null)}
       <Sc a={93.96} b={100.44}>
-        <Geo m="minacu" cams={[{t: 0, lat: -13.526, lon: -48.243, z: 5.6}, {t: 6.5, lat: -13.526, lon: -48.243, z: 4.6}]} />
-        {TG("Mina de amianto: ritmo menor, fim marcado", r(94.2))}
+        <Clip s="videos/mineracao1.mp4" de={18} z={[1.02, 1.1]} />
+        {TG("Mineração em ritmo menor, fim marcado", r(94.2))}
       </Sc>
       {(r = rr(100.44), null)}
       <Sc a={100.44} b={107.34}>
-        <FundoV><Numero ate={400} at={r(104.0)} dur={1.0} prefixo="~" sub="trabalhadores demitidos" size={240} /></FundoV>
+        <Clip s="videos/usina1.mp4" de={92.4} z={[1.02, 1.1]} dark={0.6} /><Numero ate={400} at={r(104.0)} dur={1.0} prefixo="~" sub="trabalhadores demitidos" size={240} />
         {TGtop("2019: a extração parou", r(100.6))}
       </Sc>
       {(r = rr(107.34), null)}
@@ -177,12 +177,20 @@ export const Cenas: React.FC = () => {
         <CapTitulo n={2} t="O tesouro na argila" dur={3.1} />
       </Sc>
       {(r = rr(139.7), null)}
-      <Sc a={139.7} b={160.44}>
-        <Tabela rarasAt={r(139.88)} ouro={[{s: "Nd", at: r(155.62)}, {s: "Pr", at: r(156.82)}, {s: "Dy", at: r(158.14)}, {s: "Tb", at: r(159.34)}]} apagaOutras={r(152.64)} />
+      <Sc a={139.7} b={146.62}>
+        <Tabela rarasAt={r(139.88)} />
         <Ja ate={r(141.7)}>{TGtop("17 elementos químicos", r(139.88))}</Ja>
-        <De de={r(141.84)}><Ja ate={r(146.5)}>{TGtop("O nome engana: não são tão raras", r(141.84))}</Ja></De>
-        <De de={r(146.62)}><Ja ate={r(152.5)}>{TGtop("O difícil: separar um do outro", r(150.3))}</Ja></De>
-        <De de={r(152.64)}>{TGtop("Quatro valem ouro para a indústria", r(152.64))}</De>
+        <De de={r(141.84)}>{TGtop("O nome engana: não são tão raras", r(141.84))}</De>
+      </Sc>
+      {(r = rr(146.62), null)}
+      <Sc a={146.62} b={152.64}>
+        <Clip s="videos/usina1.mp4" de={35} z={[1.02, 1.1]} dark={0.15} />
+        <De de={r(150.3)}>{TGtop("O difícil: separar um do outro", r(150.3))}</De>
+      </Sc>
+      {(r = rr(152.64), null)}
+      <Sc a={152.64} b={160.44}>
+        <Tabela rarasAt={r(152.0)} ouro={[{s: "Nd", at: r(155.62)}, {s: "Pr", at: r(156.82)}, {s: "Dy", at: r(158.14)}, {s: "Tb", at: r(159.34)}]} apagaOutras={r(152.7)} />
+        {TGtop("Quatro valem ouro para a indústria", r(152.64))}
       </Sc>
       {(r = rr(160.44), null)}
       <Sc a={160.44} b={168.36}>
@@ -208,7 +216,8 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(183.42), null)}
       <Sc a={183.42} b={192.8}>
-        <Tabela rarasAt={r(183.42)} pesadasAt={r(183.6)} />
+        <Clip s="videos/usina1.mp4" de={18.6} z={[1.02, 1.1]} dark={0.2} />
+        <Janela at={r(183.7)} img="acervo/disprosio.jpg" leg="Disprósio (metal)" cred="Foto: Images of Elements (CC BY 3.0)" Wc={560} />
         <Ja ate={r(186.6)}>{TGtop("Disprósio e térbio: os mais difíceis", r(183.7))}</Ja>
         <De de={r(186.74)}><Ja ate={r(189.9)}>{TGtop("Terras raras PESADAS", r(186.74))}</Ja></De>
         <De de={r(190.02)}>{TGtop("Minaçu tem de sobra", r(190.02))}</De>
@@ -217,7 +226,7 @@ export const Cenas: React.FC = () => {
       <Sc a={192.8} b={198.38}>
         <Geo m="pelaema" cams={[{t: 0, lat: -13.5, lon: -48.5, z: 1.0}, {t: 5.6, lat: -13.498, lon: -48.513, z: 2.4}]}>
           <Pin p={PE} at={r(194.36)} t="Pela Ema" sub="o depósito de Minaçu" />
-          <PinCartao p={PE} at={r(194.6)} v="serra_verde" vde={4} leg="Usina da Serra Verde" cred={CRED_SV} canto="ne" />
+          <PinCartao p={PE} at={r(194.6)} v="serra_verde" vde={11} leg="Usina da Serra Verde" cred={CRED_SV} canto="ne" />
         </Geo>
         <De de={r(197.14)}>{TG("Argila iônica", r(197.14))}</De>
       </Sc>
@@ -240,19 +249,23 @@ export const Cenas: React.FC = () => {
         {TG("Serra Verde", r(220.4), "empresa que explora Pela Ema")}
       </Sc>
       {(r = rr(225.7), null)}
-      <Sc a={225.7} b={238.98}>
+      <Sc a={225.7} b={233.5}>
         <Geo m="pelaema" cams={[{t: 0, lat: -13.497, lon: -48.52, z: 1.9}, {t: 13.3, lat: -13.497, lon: -48.51, z: 2.6}]}>
           <Pin p={PE} at={r(225.8)} t="Pela Ema" sub="Minaçu (GO)" />
         </Geo>
         <De de={r(224.0)}><Ja ate={r(228.3)}>{TGtop("Quase 14 anos: da pesquisa à mina", r(224.22))}</Ja></De>
         <De de={r(229.94)}><Ja ate={r(233.5)}>{TGtop("Produção comercial: janeiro de 2024", r(229.94))}</Ja></De>
-        <De de={r(233.62)}>{TGtop("Única em grande escala fora da Ásia", r(233.62), "dos 4 elementos do ímã · segundo a empresa")}</De>
+      </Sc>
+      {(r = rr(233.5), null)}
+      <Sc a={233.5} b={238.98}>
+        <Clip s="videos/usina1.mp4" de={86.3} z={[1.02, 1.1]} />
+        {TGtop("Única em grande escala fora da Ásia", r(233.62), "dos 4 elementos do ímã · segundo a empresa")}
       </Sc>
       {(r = rr(238.98), null)}
       <Sc a={238.98} b={245.48}>
-        <FundoV>
+        <>{<Clip s="videos/usina1.mp4" de={52.5} z={[1.02, 1.1]} dark={0.6} />}
           <Etapas itens={[{t: "Argila", at: r(239.0)}, {t: "Pó (concentrado)", at: r(239.6)}, {t: "Separação", at: r(242.9)}, {t: "Metal", at: r(243.6)}, {t: "Ímã", at: r(244.2)}]} />
-        </FundoV>
+        </>
         {TGtop("Minaçu está aqui: o pó", r(240.4))}
       </Sc>
       {(r = rr(245.48), null)}
@@ -261,7 +274,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(255.22), null)}
       <Sc a={255.22} b={267.44}>
-        <Geo m="pelaema" cams={[{t: 0, lat: -13.497, lon: -48.51, z: 2.6}, {t: 12.2, lat: -13.497, lon: -48.51, z: 3.2}]} dark={1} />
+        <Clip s="videos/mineracao1.mp4" de={70.5} z={[1.02, 1.1]} dark={0.5} />
         <Ja ate={r(264.3)}><Numero ate={4000} at={r(257.26)} dur={1.2} sub="toneladas de óxidos por ano · meta para 2027" size={200} /></Ja>
         <De de={r(264.44)}>{TG("Parece pouco perto de uma safra de soja…", r(264.44))}</De>
       </Sc>
@@ -271,13 +284,18 @@ export const Cenas: React.FC = () => {
         <De de={r(272.9)}><FundoV><Numero ate={2000} at={r(272.98)} dur={0.9} prefixo="+US$ " sub="por quilo de térbio · preço mínimo do contrato" size={170} /></FundoV></De>
       </Sc>
       {(r = rr(273.88), null)}
-      <Sc a={273.88} b={288.5}>
+      <Sc a={273.88} b={283.5}>
         <Geo m="mundo2" cams={[{t: 0, lat: 8, lon: 35, z: 1.6}, {t: 14.6, lat: 8, lon: 35, z: 1.7}]}>
           <Pin p={MIN} at={r(274.0)} t="Minaçu" lado="e" />
           <Pin p={PEQ} at={r(278.54)} t="Clientes chineses" cor={VERM} lado="e" />
           <Rota a={MIN} b={PEQ} at={r(278.54)} dur={1.3} cor={VERM} />
           <Xis p={[10, 40]} at={r(280.12)} t="Contratos encerrados · dez/2025" />
         </Geo>
+      </Sc>
+      {(r = rr(283.5), null)}
+      <Sc a={283.5} b={288.5}>
+        <Clip s="videos/mineracao1.mp4" de={12} z={[1.02, 1.1]} />
+        {TG("O motivo está do outro lado do mundo", r(283.9))}
       </Sc>
 
       {/* ================= CAP. 3 ================= */}
@@ -299,9 +317,9 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(313.2), null)}
       <Sc a={313.2} b={324.46}>
-        <FundoV>
+        <>{<Clip s="videos/mineracao1.mp4" de={0.5} z={[1.02, 1.1]} dark={0.6} />}
           <Tempo itens={[{ano: "ABR/25", t: "7 terras raras sob controle", at: r(313.3)}, {ano: "OUT/25", t: "lista ampliada", at: r(315.66)}, {ano: "NOV/25", t: "parte suspensa por 1 ano", at: r(319.58)}]} />
-        </FundoV>
+        </>
         <De de={r(322.76)}>{TGtop("As regras de abril continuam valendo", r(322.76))}</De>
       </Sc>
       {(r = rr(324.46), null)}
@@ -320,10 +338,10 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(337.3), null)}
       <Sc a={337.3} b={348.24}>
-        <FundoV>
+        <>{<Clip s="videos/mineracao1.mp4" de={51.6} z={[1.02, 1.1]} dark={0.6} />}
           <Ja ate={r(344.6)}><Numero ate={750} at={r(337.34)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="do Departamento de Guerra dos EUA" size={200} /></Ja>
           <Itens y={H * 0.36} itens={[{t: "ACORDO DE 15 ANOS", at: r(344.68)}, {t: "100% DA 1ª FASE", at: r(345.96)}]} size={70} />
-        </FundoV>
+        </>
       </Sc>
       {(r = rr(348.24), null)}
       <Sc a={348.24} b={354.7}>
@@ -332,22 +350,22 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(354.7), null)}
       <Sc a={354.7} b={364.7}>
-        <FundoV><Tag t="Agência de financiamento dos EUA" x={W * 0.05} y={H * 0.13} at={r(355.6)} size={44} /><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo do governo americano para ampliar a mina" y={H * 0.36} size={190} /></FundoV>
+        <>{<Clip s="videos/usina1.mp4" de={59.3} z={[1.02, 1.1]} dark={0.6} />}<Tag t="Agência de financiamento dos EUA" x={W * 0.05} y={H * 0.13} at={r(355.6)} size={44} /><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo do governo americano para ampliar a mina" y={H * 0.36} size={190} /></>
       </Sc>
       {BOT(356.0)}
       {(r = rr(364.7), null)}
       <Sc a={364.7} b={382.4}>
-        <FundoV>
+        <>{<Clip s="videos/usina1.mp4" de={0} z={[1.02, 1.1]} dark={0.6} />}
           <Ja ate={r(374.7)}><Faixa t="20 DE ABRIL DE 2026" sub="USA Rare Earth fecha acordo para comprar a Serra Verde" at={r(365.94)} y={H * 0.45} size={80} w={1100} /></Ja>
           <De de={r(374.82)}><Numero de={0} ate={2.8} dec={1} at={r(376.58)} dur={1.0} prefixo="US$ " sufixo=" bi" sub="parte em dinheiro, parte em ações" size={170} w={1100} /></De>
-        </FundoV>
+        </>
         <Janela at={r(372.9)} v="videos/serra_verde.mp4" vde={2} leg="Serra Verde · Minaçu (GO)" cred={CRED_SV} y={260} />
       </Sc>
       {(r = rr(382.4), null)}
       <Sc a={382.4} b={391.66}>
-        <FundoV>
+        <>{<Clip s="videos/mineracao1.mp4" de={89.6} z={[1.02, 1.1]} dark={0.6} />}
           <Tempo itens={[{ano: "ABR", t: "acordo de compra", at: r(382.5)}, {ano: "SET", t: "compra concluída", at: r(384.06)}, {ano: "OUT", t: "1ºs carregamentos", at: r(385.38)}, {ano: "NOV", t: "1ºs pagamentos", at: r(389.14)}]} />
-        </FundoV>
+        </>
         {TGtop("2026", r(382.5))}
       </Sc>
       {/* MARCA 2: a ordem dos fatos */}
@@ -433,10 +451,10 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(505.48), null)}
       <Sc a={505.48} b={515.72}>
-        <FundoV>
+        <>{<Clip s="videos/porto.mp4" de={8} z={[1.02, 1.1]} dark={0.55} />}
           <De de={r(508.06)}><Ja ate={r(514.6)}><Faixa t="3 A 4 MIL TONELADAS" sub="de monazita por ano" at={r(508.06)} y={H * 0.5} size={110} /></Ja></De>
           <De de={r(514.72)}><Faixa t="…até ser passado pela Índia" at={r(514.72)} y={H * 0.5} size={84} /></De>
-        </FundoV>
+        </>
         <Ja ate={r(510.2)}>{TGtop("Até a Primeira Guerra Mundial", r(505.6))}</Ja>
         <De de={r(510.38)}>{TGtop("O Brasil chegou a liderar o fornecimento mundial", r(510.6))}</De>
       </Sc>
@@ -470,9 +488,9 @@ export const Cenas: React.FC = () => {
       {/* MARCA 5: linha do tempo */}
       {(r = rr(546.12), null)}
       <Sc a={546.12} b={571.2}>
-        <FundoV>
+        <>{<Clip s="videos/usina1.mp4" de={0} z={[1.02, 1.1]} dark={0.65} />}
           <Tempo itens={[{ano: "1885", t: "monazita sai de Prado", at: r(546.3)}, {ano: "1950", t: "Orquima separa em SP", at: r(549.0)}, {ano: "2000", t: "produção estatal desativada", at: r(562.94)}, {ano: "2024", t: "Serra Verde produz em Goiás", at: r(567.7)}]} />
-        </FundoV>
+        </>
         <Ja ate={r(552.7)}>{TGtop("Uma fábrica paulista fazia isso há 70 anos", r(549.5))}</Ja>
         <De de={r(554.5)}><Ja ate={r(562.8)}>{TGtop("Tório e urânio → material nuclear", r(554.5), "a indústria encolheu até parar")}</Ja></De>
         <De de={r(567.7)}>{TGtop("O Brasil está retomando um conhecimento que já teve", r(567.7))}</De>
@@ -487,9 +505,9 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(574.6), null)}
       <Sc a={574.6} b={590.86}>
-        <FundoV>
+        <>{<Clip s="videos/usina1.mp4" de={100.7} z={[1.02, 1.1]} dark={0.55} />}
           <Etapas itens={[{t: "Ouro", at: r(575.62)}, {t: "Gado", at: r(581.78)}, {t: "Soja", at: r(582.52)}, {t: "Amianto", at: r(583.52)}, {t: "Terras raras?", at: r(590.0)}]} />
-        </FundoV>
+        </>
         <Ja ate={r(580.1)}>{TGtop("Há 300 anos: o ouro e os bandeirantes", r(575.62))}</Ja>
         <De de={r(584.56)}>{TGtop("A riqueza saía do chão e era transformada fora", r(584.56))}</De>
       </Sc>
@@ -500,16 +518,24 @@ export const Cenas: React.FC = () => {
         <Faixa t="ESTE CICLO VAI SER DIFERENTE?" at={r(591.0)} y={H * 0.4} size={90} />
       </Sc>
       {(r = rr(595.94), null)}
-      <Sc a={595.94} b={626.1}>
+      <Sc a={595.94} b={612.4}>
         <Geo m="minacu" cams={[{t: 0, lat: -13.53, lon: -48.216, z: 4.2}, {t: 30, lat: -13.53, lon: -48.214, z: 5.6}]}>
           <Pin p={CID} at={r(596.2)} t="Minaçu hoje" lado="e" />
           <PinCartao p={CID} at={r(596.5)} img="acervo/minacu2.jpg" leg="Minaçu hoje" cred="Foto: EditorGoiano (CC BY-SA 4.0) / Wikimedia Commons" canto="ne" />
         </Geo>
         <De de={r(601.96)}><Ja ate={r(606.8)}>{TG("Terreno: R$ 30 mil → R$ 50 a 60 mil", r(601.96))}</Ja></De>
         <De de={r(606.9)}><Ja ate={r(612.4)}>{TG("Escola reaberta em 2024: 300 alunos", r(606.9))}</Ja></De>
-        <De de={r(612.58)}><Ja ate={r(619.8)}>{TG("~2 mil pessoas na mina e nas prestadoras", r(614.56), "pelas contas do prefeito")}</Ja></De>
-        <De de={r(619.92)}>{TG("Filhos do amianto: curso técnico para terras raras", r(623.62))}</De>
         {TGtop("Segundo a BBC News Brasil", r(598.8))}
+      </Sc>
+      {(r = rr(612.4), null)}
+      <Sc a={612.4} b={619.86}>
+        <Clip s="videos/usina1.mp4" de={45.2} z={[1.02, 1.1]} />
+        {TG("~2 mil pessoas na mina e nas prestadoras", r(614.56), "pelas contas do prefeito")}
+      </Sc>
+      {(r = rr(619.86), null)}
+      <Sc a={619.86} b={626.1}>
+        <Ft k="senai_lab1" z={[1.1, 1.2]} />
+        {TG("Filhos do amianto: curso técnico para terras raras", r(623.62))}
       </Sc>
       {(r = rr(626.1), null)}
       <Sc a={626.1} b={642.42}>
@@ -520,7 +546,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(642.42), null)}
       <Sc a={642.42} b={659.72}>
-        <Geo m="brasil" cams={[{t: 0, lat: -14, lon: -50, z: 1.15}, {t: 17.3, lat: -15, lon: -48, z: 1.3}]} dark={1} />
+        <Clip s="videos/mineracao1.mp4" de={100} z={[1.02, 1.1]} dark={0.55} />
         <Ja ate={r(655.1)}><Numero ate={4000} at={r(650.0)} dur={1.2} prefixo="+" sub="processos de terras raras no Brasil (ANM)" size={210} /></Ja>
         <De de={r(655.24)}><Numero ate={80} at={r(655.24)} dur={0.8} prefixo="+" sufixo="%" sub="abertos de 2023 para cá" size={210} /></De>
         {TGtop("Minaçu não está sozinha", r(642.6))}
@@ -554,9 +580,9 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(688.94), null)}
       <Sc a={688.94} b={705.98}>
-        <FundoV>
+        <>{<Clip s="videos/usina1.mp4" de={69.3} z={[1.02, 1.1]} dark={0.6} />}
           <Etapas itens={[{t: "Argila", at: r(689.5)}, {t: "Separação", at: r(690.3)}, {t: "Metal", at: r(691.1)}, {t: "Ímã", at: r(691.9)}, {t: "Carro elétrico", at: r(703.0)}]} />
-        </FundoV>
+        </>
         <Ja ate={r(695.1)}>{TGtop("Da argila ao ímã, com material nosso", r(689.5))}</Ja>
         <De de={r(695.2)}><Ja ate={r(699.5)}>{TGtop("Meta: provar em escala até 2028", r(696.32))}</Ja></De>
         <De de={r(699.6)}>{TGtop("Vender a peça pronta, não só a argila", r(699.6))}</De>
@@ -564,35 +590,39 @@ export const Cenas: React.FC = () => {
       {/* opinião */}
       {(r = rr(705.98), null)}
       <Sc a={705.98} b={718.06}>
-        <Ft k="ree_oxidos" z={[1.1, 1.25]} />
+        <Clip s="videos/usina1.mp4" de={118} z={[1.02, 1.1]} dark={0.35} />
         <Ja ate={r(713.0)}><Faixa t="O NOVO OURO DO FUTURO" at={r(710.96)} y={H * 0.5} size={110} /></Ja>
         <De de={r(713.18)}>{TG("Tudo depende de tecnologia", r(713.18), "e a tecnologia depende dessas terras")}</De>
       </Sc>
       {(r = rr(718.06), null)}
       <Sc a={718.06} b={728.7}>
-        <Geo m="goias" cams={[{t: 0, lat: -15.5, lon: -49.0, z: 1.1}, {t: 10.6, lat: -15.0, lon: -48.6, z: 1.35}]} />
+        <Clip s="videos/usina1.mp4" de={28} z={[1.02, 1.1]} dark={0.3} />
         <Ja ate={r(723.4)}>{TG("Na época do ouro, a riqueza foi embora", r(718.78))}</Ja>
         <De de={r(723.48)}><Faixa t="APRENDER A SEPARAR E VENDER PRONTO" at={r(726.32)} y={H * 0.5} size={72} /></De>
       </Sc>
       {(r = rr(728.7), null)}
-      <Sc a={728.7} b={743.22}>
-        <Geo m="mundo2" cams={[{t: 0, lat: 15, lon: 20, z: 1.5}, {t: 14.5, lat: 5, lon: -20, z: 2.0}]}>
+      <Sc a={728.7} b={734.4}>
+        <Clip s="videos/mineracao1.mp4" de={25} z={[1.02, 1.1]} />
+        {TGtop("Sobreviveu ao fim de um minério…", r(728.9), "e está sentada em cima de outro")}
+      </Sc>
+      {(r = rr(734.4), null)}
+      <Sc a={734.4} b={743.22}>
+        <Geo m="mundo2" cams={[{t: 0, lat: 12, lon: 5, z: 1.6}, {t: 8.8, lat: 5, lon: -20, z: 2.0}]}>
           <Rota a={WAS} b={MIN} at={r(734.52)} dur={1.2} />
           <Rota a={PEQ} b={MIN} at={r(734.52)} dur={1.4} cor={VERM} />
           <Brilho p={MIN} at={r(735.6)} />
         </Geo>
-        <Ja ate={r(737.3)}>{TGtop("Sobreviveu ao fim de um minério…", r(728.9), "e está sentada em cima de outro")}</Ja>
-        <De de={r(737.38)}><Faixa t="DO OURO AO ÍMÃ DO CELULAR" sub="o chão de Goiás continua valendo muito" at={r(739.34)} y={H * 0.5} size={86} /></De>
+                <De de={r(737.38)}><Faixa t="DO OURO AO ÍMÃ DO CELULAR" sub="o chão de Goiás continua valendo muito" at={r(739.34)} y={H * 0.5} size={86} /></De>
       </Sc>
       {(r = rr(743.22), null)}
       <Sc a={743.22} b={755.98}>
-        <Geo m="minacu" cams={[{t: 0, lat: -13.51, lon: -48.33, z: 1.05}, {t: 12.8, lat: -13.51, lon: -48.33, z: 1.25}]} />
+        <Clip s="videos/mineracao1.mp4" de={82.7} z={[1.02, 1.1]} dark={0.2} />
         <De de={r(749.58)}>{TGtop("O Brasil grande, com fonte e sem exagero", r(749.58))}</De>
       </Sc>
       {BOT(743.3)}
       {(r = rr(755.98), null)}
       <Sc a={755.98} b={766.7}>
-        <Geo m="pelaema" cams={[{t: 0, lat: -13.497, lon: -48.51, z: 1.4}, {t: 10.7, lat: -13.497, lon: -48.51, z: 1.6}]} dark={1} />
+        <Clip s="videos/usina1.mp4" de={130} z={[1.02, 1.1]} dark={0.55} />
         <Comentario at={r(756.0)} t="Fabricar os ímãs aqui antes de exportar a argila?" sub="Responde aqui embaixo 👇" />
       </Sc>
     </>
