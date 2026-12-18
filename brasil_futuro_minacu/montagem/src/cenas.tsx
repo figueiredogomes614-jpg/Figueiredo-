@@ -338,9 +338,10 @@ export const Cenas: React.FC = () => {
       {(r = rr(364.7), null)}
       <Sc a={364.7} b={382.4}>
         <FundoV>
-          <Ja ate={r(374.7)}><Faixa t="20 DE ABRIL DE 2026" sub="USA Rare Earth fecha acordo para comprar a Serra Verde" at={r(365.94)} y={H * 0.45} size={96} /></Ja>
-          <De de={r(374.82)}><Numero de={0} ate={2.8} dec={1} at={r(376.58)} dur={1.0} prefixo="US$ " sufixo=" bi" sub="parte em dinheiro, parte em ações" size={210} /></De>
+          <Ja ate={r(374.7)}><Faixa t="20 DE ABRIL DE 2026" sub="USA Rare Earth fecha acordo para comprar a Serra Verde" at={r(365.94)} y={H * 0.45} size={80} w={1100} /></Ja>
+          <De de={r(374.82)}><Numero de={0} ate={2.8} dec={1} at={r(376.58)} dur={1.0} prefixo="US$ " sufixo=" bi" sub="parte em dinheiro, parte em ações" size={170} w={1100} /></De>
         </FundoV>
+        <Janela at={r(372.9)} v="videos/serra_verde.mp4" vde={2} leg="Serra Verde · Minaçu (GO)" cred={CRED_SV} y={260} />
       </Sc>
       {(r = rr(382.4), null)}
       <Sc a={382.4} b={391.66}>

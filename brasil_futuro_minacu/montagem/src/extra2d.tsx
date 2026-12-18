@@ -8,14 +8,14 @@ import {VideoSeguro} from "./videos";
 const clamp = {extrapolateLeft: "clamp", extrapolateRight: "clamp"} as const;
 
 /** Título com caixa escura só atrás do texto (fundo do vídeo continua claro) */
-export const Faixa: React.FC<{t: string; sub?: string; at?: number; y?: number; size?: number; cor?: string}> = ({t, sub, at = 0, y, size = 92, cor = "white"}) => {
+export const Faixa: React.FC<{t: string; sub?: string; at?: number; y?: number; size?: number; cor?: string; w?: number}> = ({t, sub, at = 0, y, size = 92, cor = "white", w}) => {
   const fr = useCurrentFrame() - f(at);
   const {H} = useDims();
   if (fr < 0) return null;
   const g = interpolate(fr, [0, 10], [0, 1], clamp);
   return (
-    <div style={{position: "absolute", top: y ?? H * 0.5, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `translateY(-50%) translateY(${(1 - g) * 26}px)`, opacity: g}}>
-      <div style={{background: "rgba(5,32,23,.78)", borderRadius: 18, padding: "18px 44px 22px", textAlign: "center", maxWidth: 1700, boxShadow: "0 18px 60px rgba(0,0,0,.35)"}}>
+    <div style={{position: "absolute", top: y ?? H * 0.5, left: 0, ...(w ? {width: w} : {right: 0}), display: "flex", justifyContent: "center", transform: `translateY(-50%) translateY(${(1 - g) * 26}px)`, opacity: g}}>
+      <div style={{background: "rgba(5,32,23,.78)", borderRadius: 18, padding: "18px 44px 22px", textAlign: "center", maxWidth: w ? w - 100 : 1700, boxShadow: "0 18px 60px rgba(0,0,0,.35)"}}>
         <div style={{fontFamily: MONT, fontWeight: 900, fontSize: size, color: cor, lineHeight: 1.05, letterSpacing: -1}}>{t}</div>
         {sub && <div style={{marginTop: 12, fontFamily: MONT, fontWeight: 800, fontSize: size * 0.4, color: COR.ouro, letterSpacing: 4, textTransform: "uppercase"}}>{sub}</div>}
       </div>

@@ -5,7 +5,7 @@ import {MONT, f, useDims} from "./lib";
 import {COR} from "./geo";
 const prog = (fr: number, at: number, dur: number, ease = Easing.inOut(Easing.cubic)) => interpolate(fr, [f(at), f(at + dur)], [0, 1], {extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease});
 /* ---------- número grande que conta (dinheiro, quantidades) ---------- */
-export const Numero: React.FC<{de?: number; ate: number; at: number; dur?: number; prefixo?: string; sufixo?: string; sub?: string; dec?: number; y?: number; size?: number}> = ({de = 0, ate, at, dur = 1.4, prefixo = "", sufixo = "", sub, dec = 0, y, size = 200}) => {
+export const Numero: React.FC<{de?: number; ate: number; at: number; dur?: number; prefixo?: string; sufixo?: string; sub?: string; dec?: number; y?: number; size?: number; w?: number}> = ({de = 0, ate, at, dur = 1.4, prefixo = "", sufixo = "", sub, dec = 0, y, size = 200, w}) => {
   const fr = useCurrentFrame();
   const {H} = useDims();
   if (fr < f(at)) return null;
@@ -13,7 +13,7 @@ export const Numero: React.FC<{de?: number; ate: number; at: number; dur?: numbe
   const v = de + (ate - de) * p;
   const txt = v.toLocaleString("pt-BR", {minimumFractionDigits: dec, maximumFractionDigits: dec});
   return (
-    <div style={{position: "absolute", top: y ?? H * 0.45, left: 0, right: 0, textAlign: "center", transform: "translateY(-50%)"}}>
+    <div style={{position: "absolute", top: y ?? H * 0.45, left: 0, ...(w ? {width: w} : {right: 0}), textAlign: "center", transform: "translateY(-50%)"}}>
       <div style={{fontFamily: MONT, fontWeight: 900, fontSize: size, color: COR.ouro, lineHeight: 1, textShadow: "0 10px 50px rgba(0,0,0,.7)", letterSpacing: -4}}>{prefixo}{txt}{sufixo}</div>
       {sub && <div style={{fontFamily: MONT, fontWeight: 800, fontSize: 48, color: "white", letterSpacing: 6, marginTop: 18, textTransform: "uppercase", opacity: prog(fr, at + 0.3, 0.4)}}>{sub}</div>}
     </div>
