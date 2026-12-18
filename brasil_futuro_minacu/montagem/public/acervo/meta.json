@@ -2,73 +2,241 @@
  "nautilus": {
   "arq": "nautilus.jpg",
   "lic": "CC0",
-  "autor": "?",
-  "nome": "USS Nautilus (SSN-571) underway at sea in June 1965.jpg"
+  "autor": "U.S. Navy",
+  "nome": "USS Nautilus (SSN-571) underway at sea in June 1965.jpg",
+  "autor_ok": "US Navy",
+  "lic_ok": "domínio público"
  },
  "camisa": {
   "arq": "camisa.jpg",
   "lic": "CC-BY-SA-3.0",
-  "autor": "?",
-  "nome": "Glowing gas mantle.jpg"
+  "autor": "Fourpointsix at English Wikipedia",
+  "nome": "Glowing gas mantle.jpg",
+  "autor_ok": "Fourpointsix",
+  "lic_ok": "CC BY-SA 3.0"
  },
  "guarapari": {
   "arq": "guarapari.jpg",
   "lic": "CC-BY-SA-4.0",
-  "autor": "?",
-  "nome": "PRAIA DA AREIA PRETA EM GUARAPARI ES.jpg"
+  "autor": "Alanbl007",
+  "nome": "PRAIA DA AREIA PRETA EM GUARAPARI ES.jpg",
+  "autor_ok": "Alanbl007",
+  "lic_ok": "CC BY-SA 4.0"
  },
  "monazita_areia": {
   "arq": "monazita_areia.jpg",
   "lic": "CC-BY-SA-4.0",
-  "autor": "?",
-  "nome": "Monazite sand.PNG"
+  "autor": "D. Kemp, A. C. Cilliers slightly modified by Gretarsson (replaced red, poorly visible scal",
+  "nome": "Monazite sand.PNG",
+  "autor_ok": "D. Kemp, A. C. Cilliers / Gretarsson",
+  "lic_ok": "CC BY-SA 4.0"
  },
  "ima_esferas": {
   "arq": "ima_esferas.jpg",
   "lic": "CC0",
-  "autor": "?",
-  "nome": "Neodymium magnet lifting spheres.jpg"
+  "autor": "user:Roo72",
+  "nome": "Neodymium magnet lifting spheres.jpg",
+  "autor_ok": "Roo72",
+  "lic_ok": "CC0"
  },
  "ree_oxidos": {
   "arq": "ree_oxidos.jpg",
   "lic": "CC-BY-SA-4.0",
-  "autor": "?",
-  "nome": "REE-oksider.jpg"
+  "autor": "Peggy Greb, US department of agriculture",
+  "nome": "REE-oksider.jpg",
+  "autor_ok": "Peggy Greb, US department of agriculture",
+  "lic_ok": "CC BY-SA 4.0"
  },
  "lago_serra": {
   "arq": "lago_serra.jpg",
   "lic": "CC-BY-SA-4.0",
-  "autor": "?",
-  "nome": "Por do sol no lago serra da mesa.jpg"
+  "autor": "Robson Romeiro",
+  "nome": "Por do sol no lago serra da mesa.jpg",
+  "autor_ok": "Robson Romeiro",
+  "lic_ok": "CC BY-SA 4.0"
  },
  "lago_cana": {
   "arq": "lago_cana.jpg",
   "lic": "CC0",
-  "autor": "?",
-  "nome": "Lago-canabrava.jpg"
+  "autor": "EditorGoiano",
+  "nome": "Lago-canabrava.jpg",
+  "autor_ok": "EditorGoiano",
+  "lic_ok": "CC0"
  },
  "amianto": {
   "arq": "amianto.jpg",
   "lic": "CC0",
-  "autor": "?",
-  "nome": "White asbestos (Chrysotile).jpg"
+  "autor": "Unknown author Unknown author",
+  "nome": "White asbestos (Chrysotile).jpg",
+  "autor_ok": "autor desconhecido",
+  "lic_ok": "domínio público"
  },
  "gado": {
   "arq": "gado.jpg",
   "lic": "CC-BY-2.0",
-  "autor": "?",
-  "nome": "Nelore cattle Brasil.jpg"
+  "autor": "Carlos Ebert",
+  "nome": "Nelore cattle Brasil.jpg",
+  "autor_ok": "Carlos Ebert",
+  "lic_ok": "CC BY 2.0"
  },
  "nautilus2": {
   "arq": "nautilus2.jpg",
   "lic": "CC0",
-  "autor": "?",
-  "nome": "US Navy 120120-N-ZZ999-001 In this file photo taken Jan. 21, 1954, the nuclear-powered submarine USS Nautilus (SSN 571) slips into the Thames River.jpg"
+  "autor": "U.S. Navy photo",
+  "nome": "US Navy 120120-N-ZZ999-001 In this file photo taken Jan. 21, 1954, the nuclear-powered submarine USS Nautilus (SSN 571) slips into the Thames River.jpg",
+  "autor_ok": "US Navy",
+  "lic_ok": "domínio público"
  },
  "monazita": {
   "arq": "monazita.jpg",
   "lic": "CC-BY-SA-3.0",
+  "autor": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;fo",
+  "nome": "Monazite-48115.jpg",
+  "autor_ok": "Robert M. Lavinsky",
+  "lic_ok": "CC BY-SA 3.0"
+ },
+ "xi": {
+  "arq": "xi.jpg",
+  "lic": "CC-BY-2.0",
+  "autor": "Officia do Palácio do Planalto",
+  "nome": "Xi Jinping 2019.jpg",
+  "autor_ok": "Palácio do Planalto",
+  "lic_ok": "CC BY 2.0"
+ },
+ "trump": {
+  "arq": "trump.jpg",
+  "lic": "CC0",
+  "autor": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;fo",
+  "nome": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+  "autor_ok": "Daniel Torok / Casa Branca",
+  "lic_ok": "domínio público"
+ },
+ "bandeira": {
+  "arq": "bandeira.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "Juliana Werneck",
+  "nome": "Bandeira do Brasil pendurada na fachada do Palácio do Planalto.jpg",
+  "autor_ok": "Juliana Werneck",
+  "lic_ok": "CC BY-SA 4.0"
+ },
+ "planalto": {
+  "arq": "planalto.jpg",
+  "lic": "CC-BY-2.0",
+  "autor": "Senado Federal",
+  "nome": "Palácio do Planalto em 2020.jpg",
+  "autor_ok": "Senado Federal",
+  "lic_ok": "CC BY 2.0"
+ },
+ "auer": {
+  "arq": "auer.jpg",
+  "lic": "CC0",
+  "autor": "Unknown author Unknown author",
+  "nome": "Carl Auer von Welsbach 1910.jpg",
+  "autor_ok": "autor desconhecido",
+  "lic_ok": "domínio público"
+ },
+ "drone": {
+  "arq": "drone.jpg",
+  "lic": "CC0",
+  "autor": "U.S. Air Force photo/Staff Sgt. Brian Ferguson",
+  "nome": "MQ-9 Reaper in flight (2007).jpg",
+  "autor_ok": "Staff Sgt. Brian Ferguson / US Air Force",
+  "lic_ok": "domínio público"
+ },
+ "missil": {
+  "arq": "missil.jpg",
+  "lic": "CC0",
+  "autor": "National Museum of the U.S. Navy",
+  "nome": "USS Bunker Hill launches the first tomahawk missile to be fired in Iraq.jpg",
+  "autor_ok": "US Navy",
+  "lic_ok": "domínio público"
+ },
+ "missil2": {
+  "arq": "missil2.jpg",
+  "lic": "CC0",
+  "autor": "Photo by: Petty Officer 3rd Class Jeramy Spivey",
+  "nome": "Tomahawk Missle Launch DVIDS379867.jpg",
+  "autor_ok": "Petty Officer 3rd Class Jeramy Spivey / US Navy",
+  "lic_ok": "domínio público"
+ },
+ "celular": {
+  "arq": "celular.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "Kskhh",
+  "nome": "5 different Smartphones.jpg",
+  "autor_ok": "Kskhh",
+  "lic_ok": "CC BY-SA 4.0"
+ },
+ "fone": {
+  "arq": "fone.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "RENATO20303",
+  "nome": "White Earphone.jpg",
+  "autor_ok": "RENATO20303",
+  "lic_ok": "CC BY-SA 4.0"
+ },
+ "turbina": {
+  "arq": "turbina.jpg",
+  "lic": "CC-BY-SA-4.0",
   "autor": "?",
-  "nome": "Monazite-48115.jpg"
+  "nome": "Windmills D1-D4 (Thornton Bank).jpg",
+  "autor_ok": "Hans Hillewaert",
+  "lic_ok": "CC BY-SA 4.0"
+ },
+ "f35": {
+  "arq": "f35.jpg",
+  "lic": "CC0",
+  "autor": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+  "nome": "F-35A flight (cropped).jpg",
+  "autor_ok": "Master Sgt. Donald R. Allen / US Air Force",
+  "lic_ok": "domínio público"
+ },
+ "fabrica_carro": {
+  "arq": "fabrica_carro.jpg",
+  "lic": "CC-BY-SA-2.0",
+  "autor": "BMW Werk Leipzig",
+  "nome": "BMW Leipzig MEDIA 050719 Download Karosseriebau max.jpg",
+  "autor_ok": "BMW Werk Leipzig",
+  "lic_ok": "CC BY-SA 2.0"
+ },
+ "carro_eletrico": {
+  "arq": "carro_eletrico.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "Carlquinn",
+  "nome": "Tesla Model 3 parked, front driver side.jpg",
+  "autor_ok": "Carlquinn",
+  "lic_ok": "CC BY-SA 4.0"
+ },
+ "carro_eletrico2": {
+  "arq": "carro_eletrico2.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "Vauxford",
+  "nome": "2018 Nissan Leaf Tekna Front.jpg",
+  "autor_ok": "Vauxford",
+  "lic_ok": "CC BY-SA 4.0"
+ },
+ "ima_nd": {
+  "arq": "ima_nd.jpg",
+  "lic": "CC-BY-3.0",
+  "autor": "Unknown author Unknown author",
+  "nome": "Nd-magnet.jpg",
+  "autor_ok": "autor desconhecido",
+  "lic_ok": "CC BY 3.0"
+ },
+ "stf": {
+  "arq": "stf.jpg",
+  "lic": "CC-BY-SA-3.0",
+  "autor": "Everton137",
+  "nome": "Supremo Tribunal Federal.jpg",
+  "autor_ok": "Everton137",
+  "lic_ok": "CC BY-SA 3.0"
+ },
+ "radar": {
+  "arq": "radar.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "RoyKabanlit",
+  "nome": "The Antenna of the AN SPY-1 Radar.JPG",
+  "autor_ok": "RoyKabanlit",
+  "lic_ok": "CC BY-SA 4.0"
  }
 }

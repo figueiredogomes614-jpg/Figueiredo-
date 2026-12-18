@@ -48,16 +48,16 @@ export const Cenas: React.FC = () => {
       </Sc>
       {/* MARCA 1: descida do espaço até Minaçu */}
       {(r = rr(15.16), null)}
-      <Sc a={15.16} b={24.6}>
+      <Sc a={15.16} b={26.6}>
         <Desce camadas={["brasil", "goias", "lagos", "minacu"]} path={[
-          {t: 0, lat: -14, lon: -52, span: 60}, {t: 2.6, lat: -14.2, lon: -48.6, span: 12}, {t: 5.2, lat: -13.6, lon: -48.35, span: 1.6}, {t: 7.6, lat: -13.51, lon: -48.33, span: 0.5}, {t: 9.5, lat: -13.51, lon: -48.33, span: 0.46}]}>
+          {t: 0, lat: -14, lon: -52, span: 60}, {t: 2.6, lat: -14.2, lon: -48.6, span: 12}, {t: 5.2, lat: -13.6, lon: -48.35, span: 1.6}, {t: 7.6, lat: -13.51, lon: -48.33, span: 0.5}, {t: 11.5, lat: -13.51, lon: -48.33, span: 0.42}]}>
           <Pin p={CID} at={r(15.98)} t="Minaçu" sub="norte de Goiás" />
         </Desce>
         <De de={r(16.98)}><Ja ate={r(21.9)}>{TG("27 mil habitantes · 500 km de Goiânia", r(16.98))}</Ja></De>
         <De de={r(22.0)}>{TG("“Os dias contados”", r(22.06), "há poucos anos")}</De>
       </Sc>
-      {(r = rr(24.6), null)}
-      <Sc a={24.6} b={32.14}>
+      {(r = rr(26.6), null)}
+      <Sc a={26.6} b={32.14}>
         <Mosaico cred="Fotos: Wikimedia Commons (licenças livres)" itens={[
           {img: "acervo/carro_eletrico.jpg", leg: "Carro elétrico", at: r(26.78)},
           {img: "acervo/turbina.jpg", leg: "Turbina de vento", at: r(28.42)},
@@ -193,7 +193,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(175.66), null)}
       <Sc a={175.66} b={183.42}>
-        <Mosaico cred="Fotos: Forças Armadas dos EUA (domínio público)" itens={[
+        <Mosaico cred="Fotos: Wikimedia Commons (licenças livres)" itens={[
           {img: "acervo/radar.jpg", leg: "Radares", at: r(175.8)},
           {img: "acervo/drone.jpg", leg: "Drones", at: r(177.28)},
           {img: "acervo/missil2.jpg", leg: "Mísseis", at: r(177.94)}]} />
@@ -318,7 +318,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(354.7), null)}
       <Sc a={354.7} b={364.7}>
-        <FundoV><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo do governo americano para ampliar a mina" y={H * 0.36} size={190} /></FundoV>
+        <FundoV><Tag t="Agência de financiamento dos EUA" x={W * 0.05} y={H * 0.13} at={r(355.6)} size={44} /><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo do governo americano para ampliar a mina" y={H * 0.36} size={190} /></FundoV>
       </Sc>
       {BOT(356.0)}
       {(r = rr(364.7), null)}
