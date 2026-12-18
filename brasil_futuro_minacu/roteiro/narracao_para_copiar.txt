@@ -8,7 +8,7 @@ Os marcadores entre colchetes NÃO são lidos.
 
 NARRAÇÃO
 
-[PARTE 1 de 3 — 2.770 caracteres]
+[PARTE 1 de 4 — 2.386 caracteres]
 
 [CAPÍTULO 1 — A cidade que quase parou]
 
@@ -24,11 +24,11 @@ Se você também gosta de ver o interior do Brasil no centro do mundo, o like aj
 
 Pra entender como Minaçu foi parar nesse mapa, a gente precisa voltar ao minério que fez a cidade nascer.
 
-Em mil novecentos e sessenta e dois, foi descoberta ali a jazida de Cana Brava, uma das maiores de amianto do mundo. A mina puxou estrada, comércio, escola. Durante décadas, Minaçu girou em torno dela.
+Na cidade, o povo conta que até o nome vem daí: mina, mais açu, que em tupi quer dizer grande. Em mil novecentos e sessenta e dois, foi descoberta ali a jazida de Cana Brava, uma das maiores de amianto do mundo. A mina puxou estrada, comércio, escola. Durante décadas, Minaçu girou em torno dela.
 
 Só que o amianto faz mal à saúde. Em dois mil e dezessete, o Supremo Tribunal Federal proibiu a produção no país. Goiás aprovou uma lei permitindo a extração só para exportar, o Supremo derrubou essa lei, e o estado fixou um prazo de cinco anos para encerrar de vez. A mineradora continua operando em escala menor, mas o município inteiro sabe que esse ciclo tem data para acabar.
 
-Pense numa cidade onde boa parte do dinheiro vinha de uma mina só, e essa mina entra em contagem regressiva.
+Em dois mil e dezenove, a extração chegou a parar, e cerca de quatrocentos trabalhadores foram demitidos. Um comerciante contou à BBC News Brasil que Minaçu virou uma cidade fantasma naquela época.
 
 Minaçu tinha uma vantagem. Fica entre dois lagos de usina, Serra da Mesa e Cana Brava. O de Serra da Mesa é o maior do Brasil em volume de água. Tem praia de rio, pesca, pôr do sol bonito. Mas turismo sozinho não paga a conta de uma cidade mineira.
 
@@ -38,19 +38,19 @@ A resposta estava a poucos quilômetros do centro, numa argila avermelhada que, 
 
 Terras raras são um grupo de dezessete elementos químicos. O nome engana: elas aparecem em vários lugares da crosta da Terra. O difícil é achar em quantidade que valha a pena e, principalmente, separar um elemento do outro.
 
+[PARTE 2 de 4 — 2.542 caracteres]
+
 Quatro deles valem ouro para a indústria. Neodímio, praseodímio, disprósio e térbio. Com eles se faz o ímã mais forte que existe, do tamanho de uma moeda, capaz de segurar um peso muitas vezes maior que o dele.
 
 Esse ímã está no seu celular, no fone de ouvido, no motor do carro elétrico e no gerador da turbina eólica. Está também em radares, drones e mísseis. Quem controla o ímã controla uma parte grande da economia deste século.
 
 O disprósio e o térbio são os mais difíceis de encontrar. São as chamadas terras raras pesadas. Justamente as que Minaçu tem de sobra.
 
-[PARTE 2 de 3 — 2.803 caracteres]
-
 O depósito de Minaçu se chama Pela Ema. É de um tipo chamado argila iônica: esses elementos ficam grudados nos grãos da argila, quase como sal em areia molhada. Em vez de explodir rocha dura e moer pedra, dá pra soltar esses elementos lavando a argila com uma solução de sal.
 
 Esse tipo de depósito é comum no sul da China, e é de lá que sai a maior parte das pesadas no mundo. Fora da Ásia, é muito difícil de achar.
 
-A empresa que explora Pela Ema se chama Serra Verde. Ela começou a produção comercial em janeiro de dois mil e vinte e quatro, e afirma ser a única produtora em grande escala, fora da Ásia, dos quatro elementos que vão no ímã.
+A empresa que explora Pela Ema se chama Serra Verde. Foram quase catorze anos entre as primeiras pesquisas e a mina funcionando. A produção comercial começou em janeiro de dois mil e vinte e quatro, e a empresa afirma ser a única produtora em grande escala, fora da Ásia, dos quatro elementos que vão no ímã.
 
 A meta da primeira fase é chegar a quatro mil toneladas de óxidos de terras raras por ano no segundo trimestre de dois mil e vinte e sete. Parece pouco perto de uma safra de soja. Só que cada quilo de térbio, no contrato que a gente vai ver daqui a pouco, tem preço mínimo de mais de dois mil dólares.
 
@@ -68,6 +68,8 @@ Pra uma fábrica de carro na Alemanha ou de caça nos Estados Unidos, isso acend
 
 Foi aí que os americanos olharam pro cerrado.
 
+[PARTE 3 de 4 — 2.337 caracteres]
+
 O Departamento de Guerra dos Estados Unidos colocou setecentos e cinquenta milhões de dólares numa empresa criada só pra comprar a produção de Minaçu. O acordo é de quinze anos e cobre cem por cento da primeira fase. Pela primeira vez no mercado, segundo a empresa, um contrato desses garante preço mínimo para o disprósio e o térbio.
 
 Além disso, a agência de financiamento do governo americano aprovou um empréstimo de quinhentos e sessenta e cinco milhões de dólares pra Serra Verde ampliar a mina.
@@ -76,11 +78,11 @@ O anúncio maior veio em vinte de abril de dois mil e vinte e seis. A americana 
 
 No mês seguinte saíram os primeiros carregamentos em escala comercial. Em novembro entraram os primeiros pagamentos.
 
-[PARTE 3 de 3 — 2.726 caracteres]
-
 Eu acho que o detalhe mais forte dessa história é a ordem dos fatos. Primeiro a China fecha a torneira. Depois os Estados Unidos correm atrás de quem tem o mesmo tipo de argila que existe no sul da China. E quem tem está em Goiás.
 
 Europa, Japão e Canadá também acompanham de perto, porque são poucos os lugares fora da Ásia com esse material pesado em produção.
+
+O Brasil também percebeu o valor do que tem. Em dezembro de dois mil e vinte e seis, segundo a CNN Brasil, o governo passou a estudar se limita ou taxa a exportação de terras raras para os Estados Unidos, como resposta às tarifas americanas sobre produtos brasileiros. Por enquanto é só um estudo, sem decisão. Mas mostra que essa argila virou peso numa negociação entre países.
 
 Tem um número do próprio governo americano que mostra o tamanho da chance. A China tem quarenta e quatro milhões de toneladas de reservas. O Brasil tem VINTE E UM milhões, quase metade.
 
@@ -94,9 +96,11 @@ Goiás já viveu isso antes. Há trezentos anos, o ouro trouxe os bandeirantes e
 
 A pergunta que Minaçu faz agora é se o ciclo das terras raras vai ser diferente.
 
-Na cidade, o movimento já mudou. O comércio voltou a esquentar, os imóveis subiram e cursos técnicos ficaram cheios, como mostrou uma reportagem da BBC News Brasil. Moradores de assentamentos vizinhos pedem atenção com os córregos e com a terra. A Serra Verde diz que segue as normas ambientais e trabalha para reduzir os impactos.
+[PARTE 4 de 4 — 2.589 caracteres]
 
-E Minaçu não está sozinha. Goiás virou palco de uma corrida, com outros projetos em pesquisa no estado.
+Em Minaçu, o movimento já mudou. Segundo a reportagem da BBC News Brasil, um terreno que custava trinta mil reais hoje sai por cinquenta, sessenta mil. Uma escola que estava fechada reabriu em dois mil e vinte e quatro e já tem trezentos alunos. Pelas contas do prefeito, perto de duas mil pessoas trabalham na mina e nas empresas que prestam serviço a ela. Jovens cujo pai e avô trabalharam no amianto agora fazem curso técnico pensando nas terras raras. Moradores de assentamentos vizinhos pedem atenção com os córregos e com a terra, e uma fiscalização ambiental apontou desmatamento sem autorização. A Serra Verde diz que leva a sério qualquer impacto e trabalha com as autoridades para reduzir os problemas.
+
+E Minaçu não está sozinha. Segundo a Agência Nacional de Mineração, citada pela BBC, o Brasil tem mais de quatro mil processos ativos para pesquisar ou explorar terras raras, e mais de oitenta por cento foram abertos de dois mil e vinte e três pra cá. Goiás está no meio dessa corrida.
 
 O passo que mais me anima está em Minas Gerais. Em Lagoa Santa, perto de Belo Horizonte, o centro de pesquisa do Senai montou uma linha piloto que cobre quase todo o caminho de fabricação de um ímã de terras raras. O projeto se chama MagBras, tem a WEG à frente e reúne dezenas de empresas e institutos.
 
@@ -104,7 +108,7 @@ Neste ano, essa linha recebeu um lote de carbonato extraído no próprio Brasil 
 
 Se der certo, o Brasil deixa de vender só a argila e passa a vender a peça que vai dentro do carro elétrico.
 
-[SUA OPINIÃO AQUI]
+Na minha opinião, o Brasil precisa ser firme com as terras raras, porque elas vão ser o novo ouro do futuro. Tudo hoje depende de tecnologia, e a tecnologia depende dessas terras. Na época do ouro, nós fomos roubados: deixamos levarem a nossa riqueza embora. O caminho mais viável é aprender a tecnologia da separação e vender a mercadoria pronta.
 
 Minaçu sobreviveu ao fim de um minério e agora está sentada em cima de outro, que as duas maiores potências do planeta querem ter. Dos trezentos anos de ouro até o ímã do celular, o chão de Goiás continua valendo muito.
 
