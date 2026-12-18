@@ -38,6 +38,7 @@ Quer acompanhar o front pelo mapa todo dia? Se inscreve e ativa o sininho.
 - Linha de frente: DeepState.
 - Estrada P-79 e rio Oskil: © colaboradores do OpenStreetMap (ODbL).
 - Fotos: ArmyInform / Forças Armadas da Ucrânia (CC BY 4.0) — Borova, operador de drone, 3ª Brigada de Assalto.
+- Fotos de Kostiantyn Mashovets e Maksym Zhorin: reprodução.
 - Foto do rio Oskil perto de Kruhliakivka: Wikimedia Commons (licença livre; autor na página do arquivo).
 - Música: "Volatile Reaction", "Impending Boom" e "Darkest Child" – Kevin MacLeod (incompetech.com), licença CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
