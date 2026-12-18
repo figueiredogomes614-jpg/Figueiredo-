@@ -45,8 +45,9 @@ export const Cenas: React.FC = () => {
           <Pin p={MIN} at={r(8.8)} t="Minaçu (GO)" lado="e" />
           <Pin p={WAS} at={r(11.8)} t="🇺🇸 EUA" />
           <Rota a={MIN} b={WAS} at={r(11.9)} dur={1.4} />
+          <PinCartao p={WAS} at={r(11.16)} img="acervo/trump.jpg" leg="Governo Trump" cred="Foto: Daniel Torok / Casa Branca (domínio público)" canto="ne" />
         </Geo>
-        <De de={r(13.72)}><Faixa t="CONTRATO DE 15 ANOS" sub="comprador montado com dinheiro do governo dos EUA" at={r(13.72)} y={H * 0.5} size={74} /></De>
+        <De de={r(13.72)}><Faixa t="CONTRATO DE 15 ANOS" sub="comprador montado com dinheiro do governo dos EUA" at={r(13.72)} y={H * 0.64} size={70} /></De>
       </Sc>
       {/* MARCA 1: descida do espaço até Minaçu */}
       {(r = rr(15.16), null)}
@@ -151,7 +152,8 @@ export const Cenas: React.FC = () => {
           <Pin p={CID} at={r(113.5)} t="Minaçu" />
           <Pin p={MESA} at={r(117.84)} t="Lago de Serra da Mesa" lado="e" />
           <Pin p={CANA} at={r(118.6)} t="Lago de Cana Brava" lado="e" />
-          <PinCartao p={MESA} at={r(124.56)} ate={r(131.2)} img="acervo/lago_serra.jpg" leg="Pôr do sol no lago" cred="Foto: Wikimedia Commons" canto="se" />
+          <PinCartao p={CANA} at={r(118.9)} ate={r(124.4)} img="acervo/lago_cana.jpg" leg="Lago de Cana Brava" cred="Foto: EditorGoiano (CC0) / Wikimedia Commons" canto="se" />
+          <PinCartao p={MESA} at={r(124.56)} ate={r(131.2)} img="acervo/lago_serra.jpg" leg="Lago de Serra da Mesa" cred="Foto: Robson Romeiro (CC BY-SA 4.0) / Wikimedia Commons" canto="se" />
         </Geo>
         <De de={r(120.96)}><Ja ate={r(124.4)}>{TGtop("Serra da Mesa: o maior do Brasil em volume de água", r(120.96))}</Ja></De>
         <De de={r(128.06)}>{TGtop("Mas o turismo sozinho não paga a conta", r(128.06))}</De>
@@ -212,6 +214,7 @@ export const Cenas: React.FC = () => {
       <Sc a={192.8} b={198.38}>
         <Geo m="pelaema" cams={[{t: 0, lat: -13.5, lon: -48.5, z: 1.0}, {t: 5.6, lat: -13.498, lon: -48.513, z: 2.4}]}>
           <Pin p={PE} at={r(194.36)} t="Pela Ema" sub="o depósito de Minaçu" />
+          <PinCartao p={PE} at={r(194.6)} v="serra_verde" vde={4} leg="Usina da Serra Verde" cred={CRED_SV} canto="ne" />
         </Geo>
         <De de={r(197.14)}>{TG("Argila iônica", r(197.14))}</De>
       </Sc>
