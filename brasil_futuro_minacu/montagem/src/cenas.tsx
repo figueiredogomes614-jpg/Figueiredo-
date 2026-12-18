@@ -87,7 +87,6 @@ export const Cenas: React.FC = () => {
           <Rota a={WAS} b={MIN} at={r(40.1)} dur={1.2} />
           <Rota a={PEQ} b={MIN} at={r(40.1)} dur={1.4} cor={VERM} />
           <Brilho p={MIN} at={r(41.2)} />
-          <PinCartao p={WAS} at={r(38.95)} ate={r(39.66)} img="acervo/casa_branca.jpg" leg="Washington · Casa Branca" cred="Foto: Cezary p (CC BY-SA 4.0) / Wikimedia Commons" canto="se" />
           <PinCartao p={PEQ} at={r(39.7)} img="acervo/xi.jpg" leg="Pequim · governo chinês" cred="Foto: Palácio do Planalto (CC BY 2.0)" canto="se" />
         </Geo>
       </Sc>
@@ -429,7 +428,6 @@ export const Cenas: React.FC = () => {
       <Sc a={500.0} b={505.48}>
         <Geo m="costa" cams={[{t: 0, lat: -19.3, lon: -39.9, z: 1.2}, {t: 5.5, lat: -19.8, lon: -40.2, z: 1.5}]}>
           <Pin p={GUARA} at={r(503.0)} t="Guarapari (ES)" />
-          <PinCartao p={GUARA} at={r(503.3)} img="acervo/guarapari.jpg" leg="Areia preta" cred="Foto: Wikimedia Commons" canto="ne" />
         </Geo>
       </Sc>
       {(r = rr(505.48), null)}
