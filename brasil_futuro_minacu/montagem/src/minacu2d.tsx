@@ -222,24 +222,30 @@ export const Gemeos: React.FC<{chinaAt: number; precoAt: number}> = ({chinaAt, p
 /** Duas roscas lado a lado (percentuais) */
 export const DuasRoscas: React.FC<{a: {pct: number; at: number; rot: string; sub: string}; b: {pct: number; at: number; rot: string; sub: string}}> = ({a, b}) => {
   const fr = useCurrentFrame();
-  const R = 190, c = 2 * Math.PI * R;
-  const um = (d: typeof a, cx: number) => {
+  const x0 = 260, L = 1150;
+  const um = (d: typeof a, y: number, cor: string) => {
     const p = interpolate(fr, [f(d.at), f(d.at) + 35], [0, d.pct], {...clamp, easing: Easing.out(Easing.cubic)});
     const o = prog(fr, d.at - 0.2, 0.4);
     return (
-      <g opacity={o}>
-        <circle cx={cx} cy={470} r={R} fill="none" stroke="rgba(255,255,255,.12)" strokeWidth={62} />
-        <circle cx={cx} cy={470} r={R} fill="none" stroke={VERM} strokeWidth={62} strokeDasharray={`${(c * p) / 100} ${c}`} transform={`rotate(-90 ${cx} 470)`} />
-        <text x={cx} y={500} textAnchor="middle" fontFamily={MONT} fontWeight={900} fontSize={104} fill="white">~{Math.round(p)}%</text>
-        <text x={cx} y={770} textAnchor="middle" fontFamily={MONT} fontWeight={900} fontSize={50} fill="white">{d.rot}</text>
-        <text x={cx} y={825} textAnchor="middle" fontFamily={MONT} fontWeight={700} fontSize={30} fill={OURO}>{d.sub}</text>
-      </g>
+      <div style={{position: "absolute", left: x0, top: y, opacity: o}}>
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 46, color: "white", letterSpacing: 3}}>{d.rot}</div>
+        <div style={{display: "flex", alignItems: "center", marginTop: 14}}>
+          <div style={{width: L, height: 70, background: "rgba(255,255,255,.08)", borderRadius: 8, position: "relative", overflow: "hidden"}}>
+            <div style={{position: "absolute", left: 0, top: 0, bottom: 0, width: (L * p) / 100, background: `linear-gradient(90deg, ${cor}aa, ${cor})`, borderRadius: 8}} />
+          </div>
+          <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 88, color: OURO, marginLeft: 36}}>≈ {Math.round(p)}%</div>
+        </div>
+        <div style={{fontFamily: MONT, fontWeight: 700, fontSize: 28, color: "white", opacity: 0.75, marginTop: 10}}>{d.sub}</div>
+      </div>
     );
   };
   return (
     <FundoV>
-      <div style={{position: "absolute", top: 70, left: 0, right: 0, textAlign: "center", fontFamily: MONT, fontWeight: 900, fontSize: 60, color: "white", opacity: prog(fr, 0, 0.5)}}>🇨🇳 A FATIA DA CHINA</div>
-      <svg width={1920} height={1080} style={{position: "absolute"}}>{um(a, 560)}{um(b, 1360)}</svg>
+      <div style={{position: "absolute", top: 110, left: 0, right: 0, textAlign: "center", opacity: prog(fr, 0, 0.5)}}>
+        <span style={{fontFamily: MONT, fontWeight: 900, fontSize: 56, color: "white", background: "rgba(5,32,23,.85)", border: `3px solid ${OURO}`, borderRadius: 12, padding: "10px 30px"}}>🇨🇳 FATIA DA CHINA</span>
+      </div>
+      {um(a, 380, "#7fc8a9")}
+      {um(b, 700, OURO)}
     </FundoV>
   );
 };

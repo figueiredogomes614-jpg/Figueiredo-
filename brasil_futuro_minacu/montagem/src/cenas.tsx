@@ -338,10 +338,11 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(337.3), null)}
       <Sc a={337.3} b={348.24}>
-        <>{<Clip s="videos/mineracao1.mp4" de={51.6} z={[1.02, 1.1]} dark={0.6} />}
-          <Ja ate={r(344.6)}><Numero ate={750} at={r(337.34)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="do Departamento de Guerra dos EUA" size={200} /></Ja>
-          <Itens y={H * 0.36} itens={[{t: "ACORDO DE 15 ANOS", at: r(344.68)}, {t: "100% DA 1ª FASE", at: r(345.96)}]} size={70} />
-        </>
+        <FundoV>
+          <Ja ate={r(344.6)}><Numero ate={750} at={r(337.34)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="do Departamento de Guerra dos EUA" size={150} w={1100} caixa /></Ja>
+          <De de={r(344.6)}><Itens y={H * 0.36} itens={[{t: "ACORDO DE 15 ANOS", at: r(344.68)}, {t: "100% DA 1ª FASE", at: r(345.96)}]} size={70} /></De>
+        </FundoV>
+        <Janela at={r(337.6)} ate={r(344.6)} v="videos/mineracao1.mp4" vde={51.6} leg="Comprar toda a produção" cred="Imagem ilustrativa" y={260} />
       </Sc>
       {(r = rr(348.24), null)}
       <Sc a={348.24} b={354.7}>
@@ -350,15 +351,17 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(354.7), null)}
       <Sc a={354.7} b={364.7}>
-        <>{<Clip s="videos/usina1.mp4" de={59.3} z={[1.02, 1.1]} dark={0.6} />}<Tag t="Agência de financiamento dos EUA" x={W * 0.05} y={H * 0.13} at={r(355.6)} size={44} /><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo do governo americano para ampliar a mina" y={H * 0.36} size={190} /></>
+        <FundoV><Tag t="Agência de financiamento dos EUA" x={W * 0.05} y={H * 0.13} at={r(355.6)} size={44} /><Numero ate={565} at={r(359.6)} dur={1.0} prefixo="US$ " sufixo=" mi" sub="empréstimo para ampliar a mina" size={150} w={1100} caixa /></FundoV>
+        <Janela at={r(357.0)} v="videos/usina1.mp4" vde={59.3} leg="Ampliar a mina" cred="Imagem ilustrativa" y={260} />
       </Sc>
       {BOT(356.0)}
       {(r = rr(364.7), null)}
       <Sc a={364.7} b={382.4}>
-        <>{<Clip s="videos/usina1.mp4" de={0} z={[1.02, 1.1]} dark={0.6} />}
+        <FundoV>
           <Ja ate={r(374.7)}><Faixa t="20 DE ABRIL DE 2026" sub="USA Rare Earth fecha acordo para comprar a Serra Verde" at={r(365.94)} y={H * 0.45} size={80} w={1100} /></Ja>
-          <De de={r(374.82)}><Numero de={0} ate={2.8} dec={1} at={r(376.58)} dur={1.0} prefixo="US$ " sufixo=" bi" sub="parte em dinheiro, parte em ações" size={170} w={1100} /></De>
-        </>
+          <De de={r(374.82)}><Numero de={0} ate={2.8} dec={1} at={r(376.58)} dur={1.0} prefixo="US$ " sufixo=" bi" sub="parte em dinheiro, parte em ações" size={150} w={1100} caixa /></De>
+        </FundoV>
+        <Janela at={r(366.2)} ate={r(372.6)} v="videos/usina1.mp4" vde={0} leg="Usina de beneficiamento" cred="Imagem ilustrativa" y={260} />
         <Janela at={r(372.9)} v="videos/serra_verde.mp4" vde={2} leg="Serra Verde · Minaçu (GO)" cred={CRED_SV} y={260} />
       </Sc>
       {(r = rr(382.4), null)}
