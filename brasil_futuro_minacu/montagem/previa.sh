@@ -2,7 +2,7 @@
 # prévia baixa: 5 partes de ~2,5 min, junta e mixa o áudio inteiro de uma vez
 set -e
 cd "$(dirname "$0")"; mkdir -p out/previa
-TOT=23001
+TOT=$(node -e "console.log(Math.round((769.48+2.94)*30))")
 P=(0 4600 9200 13800 18400 $TOT)
 for i in 0 1 2 3 4; do
   a=${P[$i]}; b=$((${P[$((i+1))]}-1)); f=out/previa/p$i.mp4
