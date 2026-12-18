@@ -1,0 +1,40 @@
+# idioma=pt duracao=153.8s
+[    0.0-    7.3] Quatro deles valem ouro para a indústria, neodímio, prazeodímio, desprócio e térbio.
+[    8.0-   13.1] Com eles, se faz o Iman mais forte que existe, do tamanho de uma moeda, capaz de segurar
+[   13.1-   15.3] um peso muitas vezes maior que o dele.
+[   15.7-   20.7] Esse Iman está no seu celular, no fone de ouvido, no motor do carro elétrico e
+[   20.7-   22.3] no gerador da turbina eólica.
+[   23.0-   25.8] Está também em radares, drones e mísseis.
+[   25.8-   30.3] Quem controla o Iman controla uma parte grande da economia deste século.
+[   30.8-   34.2] O desprócio e o térbio são os mais difíceis de encontrar.
+[   34.7-   36.8] São as chamadas terras raras pesadas.
+[   37.4-   39.8] Justamente as que Minasul tem de sobra.
+[   40.2-   42.4] O depósito de Minasul se chama Pelaema.
+[   43.1-   45.0] É de um tipo chamado argila iônica.
+[   45.8-   50.3] Esses elementos ficam grudados nos grãos da argila, quase como sal em areia molhada.
+[   50.9-   56.0] Em vez de explodir rocha dura e moer pedra, dá para soltar esses elementos lavando a argila
+[   56.0-   57.4] com uma solução de sal.
+[   57.8-   62.9] Esse tipo de depósito é comum no sul da China, e é de lá que sai a maior parte das pesadas
+[   62.9-   63.4] no mundo.
+[   64.6-   66.8] Fora da Ásia, é muito difícil de achar.
+[   67.3-   70.6] A empresa que explora Pelaema se chama Serra Verde.
+[   71.1-   75.3] Foram quase 14 anos entre as primeiras pesquisas e a mina funcionando.
+[   75.7-   81.9] A produção comercial começou em janeiro de 2024, e a empresa afirma ser a única produtora
+[   81.9-   85.9] em grande escala fora da Ásia, dos quatro elementos que vão no IMA.
+[   86.4-   89.5] O pó que sai de Minasul ainda está longe de virar IMA.
+[   90.2-   92.2] O passo mais difícil vem depois.
+[   92.9-   97.5] Separar um elemento do outro, que são quase iguais, feito irmãos gêmeos.
+[   98.0-  100.0] É nessa etapa que a China manda no mundo.
+[  100.5-  102.3] E é nela que o preço dispara.
+[  102.3-  108.1] A meta da primeira fase é chegar a 4 mil toneladas de óxidos de terras raras por ano
+[  108.1-  111.1] no segundo trimestre de 2027.
+[  111.8-  114.3] Parece pouco perto de uma safra de soja.
+[  114.8-  119.5] Só que cada quilo de térbio no contrato que a gente vai ver daqui a pouco tem preço
+[  119.5-  121.3] mínimo de mais de 2 mil dólares.
+[  121.7-  126.5] Por muito tempo, quem comprava o concentrado de Minasul eram clientes chineses.
+[  127.1-  133.2] Em dezembro de 2025, a Serra Verde decidiu encerrar esses contratos antes do prazo.
+[  133.6-  135.4] E o motivo está do outro lado do mundo.
+[  135.9-  141.7] Segundo o serviço geológico dos Estados Unidos, a China tirou do chão perto de 70%
+[  141.7-  144.4] de seminário no planeta em 2025.
+[  145.7-  152.8] Na separação e no refino, a fatia chinesa chega perto de 90% segundo a Agência Internacional
+[  152.8-  153.4] de Energia.

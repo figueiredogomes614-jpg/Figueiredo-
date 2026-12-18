@@ -1,0 +1,42 @@
+# idioma=pt duracao=167.6s
+[    0.0-    2.1] Em Minasu, o movimento já mudou.
+[    3.1-    8.3] Segundo a reportagem da BBC News Brasil, um terreno que custava 30 mil reais hoje sai
+[    8.3-   16.2] por 50, 60 mil, uma escola que estava fechada reabriu em 2024 e já tem 300 alunos.
+[   16.7-   22.0] Pelas contas do prefeito, perto de 2 mil pessoas trabalham na mina e nas empresas que prestam
+[   22.0-   22.9] serviço a ela.
+[   24.0-   29.2] Jovens cujo pai e avô trabalharam no amianto agora fazem curso técnico pensando nas
+[   29.2-   29.9] terras raras.
+[   30.2-   34.8] Moradores de assentamentos vizinhos pedem atenção com os córregos e com a terra.
+[   35.3-   39.3] E uma fiscalização ambiental apontou desmatamentos sem autorização.
+[   39.9-   44.9] A Serra Verde diz que leva a sério qualquer impacto e trabalha com as autoridades para
+[   44.9-   45.9] reduzir os problemas.
+[   46.5-   48.4] Em Minasu, não está sozinha.
+[   49.0-   54.9] Segundo a Agência Nacional de Mineração citada pela BBC, o Brasil tem mais de 4 mil
+[   54.9-   61.0] processos ativos para pesquisar ou explorar terras raras e mais de 80% foram abertos
+[   61.0-   63.3] de 2023 para cá.
+[   63.8-   69.0] Goiás está no meio dessa corrida, o passo que mais me anima está em Minas Gerais.
+[   69.8-   74.6] Em Lagoa Santa, perto de Belo Horizonte, o Centro de Pesquisa do Senai montou uma
+[   74.6-   79.1] linha piloto que cobre quase todo o caminho de fabricação de um imã de terras raras.
+[   79.8-   81.7] O projeto se chama Magbrass.
+[   82.1-   85.7] Tem a WEG à frente e reúne dezenas de empresas e institutos.
+[   86.3-   91.3] Neste ano, essa linha recebeu um lote de carbonato extraído no próprio Brasil para testes,
+[   91.7-   92.5] 20 quilos.
+[   93.0-   98.5] Parece pouco, mas é o começo de um teste do caminho inteiro, da argila ao imã, com material
+[   98.5-   98.8] nosso.
+[   99.3-  103.2] A meta é provar até 2028 o que dá para fazer isso em escala.
+[  103.7-  108.0] Se der certo, o Brasil deixa de vender só a argila e passa a vender a peça
+[  108.0-  109.6] que vai dentro do carro elétrico.
+[  110.0-  115.1] Na minha opinião, o Brasil precisa ser firme com as terras raras, porque elas vão ser o
+[  115.1-  116.4] novo ouro do futuro.
+[  117.3-  121.4] Tudo hoje depende de tecnologia e a tecnologia depende dessas terras.
+[  122.1-  126.9] Na época do ouro, nós fomos roubados, deixamos levar em a nossa riqueza embora.
+[  127.5-  132.8] O caminho mais viável é aprender a tecnologia da separação e vender a mercadoria pronta.
+[  132.8-  137.8] Minasso sobreviveu ao fim de um minério e agora está sentada em cima de outro, que
+[  137.8-  140.4] as duas maiores potências do planeta querem ter.
+[  141.5-  146.7] Dos 300 anos de ouro até o imã do celular, o chão de Goiás continua valendo muito.
+[  147.3-  151.7] Se você sentiu orgulho de ver uma cidade do cerrado entrar nessa disputa, se inscreve
+[  151.7-  152.9] no Brasil do futuro.
+[  153.6-  157.9] Aqui a gente mostra o que o país tem de grande, confonte e sem exagero.
+[  158.3-  159.4] E me conta nos comentários.
+[  160.0-  165.0] Você acha que o Brasil deveria exigir que parte desses imãs seja fabricada aqui dentro
+[  165.0-  167.0] antes de mandar a argila para fora?

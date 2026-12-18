@@ -1,0 +1,42 @@
+# idioma=pt duracao=154.4s
+[    0.0-    5.8] Em abril de 2025, Pequinha apertou o controle sobre a exportação de sete terras raras,
+[    6.2-    8.4] entre elas o desprósio e o térbio.
+[    8.9-   11.1] Seis meses depois, ampliou a lista.
+[   11.7-   16.8] Um mês mais tarde, suspendeu parte das novas regras por um ano, mas as de abril continuam
+[   16.8-   17.2] valendo.
+[   17.7-   22.2] Para uma fábrica de carro na Alemanha ou de caça nos Estados Unidos, isso acendeu
+[   22.2-   23.0] a luz vermelha.
+[   23.3-   25.2] Sem imã, a linha de montagem para.
+[   25.7-   27.7] Foi aí que os americanos olharam pro cerrado.
+[   27.7-   33.9] O Departamento de Guerra dos Estados Unidos colocou 750 milhões de dólares numa empresa
+[   33.9-   36.4] criada só para comprar a produção de mina-su.
+[   37.0-   40.9] O acordo é de 15 anos e cobre 100% da primeira fase.
+[   41.5-   45.5] Pela primeira vez no mercado, segundo a empresa, um contrato desses garante preço
+[   45.5-   47.6] mínimo para o desprósio e o térbio.
+[   48.0-   52.7] Além disso, a Agência de Financiamento do Governo Americano aprovou um empréstimo
+[   52.7-   57.5] de 565 milhões de dólares para a Serra Verde, ampliar a mina.
+[   58.0-   61.6] O anúncio maior veio em 20 de abril de 2026.
+[   62.4-   67.6] A americana USA Rare Earth fechou acordo para comprar o grupo Serra Verde inteiro.
+[   68.1-   72.2] Num negócio avaliado em cerca de 2,8 bilhões de dólares.
+[   72.7-   74.8] Parte em dinheiro e parte em ações.
+[   75.7-   77.9] A compra foi concluída em setembro.
+[   78.4-   81.5] No mês seguinte, saíram os primeiros carregamentos em escala comercial.
+[   82.1-   84.4] Em novembro, entraram os primeiros pagamentos.
+[   84.9-   88.6] Eu acho que o detalhe mais forte dessa história é a Ordem dos Fatos.
+[   88.9-   90.6] Primeiro, a China fecha a torneira.
+[   91.1-   96.1] Depois, os Estados Unidos correm atrás de quem tem o mesmo tipo de argila que existe no Sul da China.
+[   96.6-   97.7] E quem tem está em Goiás.
+[   98.2-  101.1] Europa, Japão e Canadá também acompanham de perto.
+[  101.6-  105.7] Porque são poucos os lugares fora da Ásia com esse material pesado em produção.
+[  106.3-  108.9] O Brasil também percebeu o valor do que tem.
+[  109.4-  117.3] Em dezembro de 2026, segundo a CNN Brasil, o governo passou a estudar se limita ou taxa
+[  117.3-  122.5] à exportação de terras raras para os Estados Unidos, como resposta às tarifas americanas
+[  122.5-  123.9] sobre produtos brasileiros.
+[  124.4-  126.6] Por enquanto, é só um estudo, sem decisão.
+[  127.0-  130.8] Mas mostra que essa argila virou peso numa negociação entre países.
+[  131.3-  135.5] Tem um número do próprio governo americano, que mostra o tamanho da chance.
+[  136.2-  139.9] A China tem 44 milhões de toneladas de reservas.
+[  140.5-  144.0] O Brasil tem 21 milhões, quase metade.
+[  144.4-  149.4] Mas no ano passado, para cada tonelada que o Brasil tirou do chão, a China tirou 135.
+[  150.2-  151.5] O Tesouro está aqui.
+[  152.1-  153.9] A produção ainda está engatinhando.

@@ -1,0 +1,31 @@
+# idioma=pt duracao=134.2s
+[    0.0-    1.4] Só que nem sempre foi assim.
+[    1.9-    5.7] Teve uma época em que o mundo vinha buscar terras raras nas praias brasileiras.
+[    6.1-   13.2] Por volta de 1885, navios começaram a sair de Prado, no sul da Bahia, carregados de uma
+[   13.2-   14.8] areia escura da beira do mar.
+[   15.3-   19.1] Era a monazita, um mineral cheio de terras raras e ditório.
+[   19.6-   21.1] O destino era a Europa.
+[   22.0-   27.7] O químico austríaco Carl Auer von Welsbach tinha inventado a camisa do Lampião Agass,
+[   27.7-   32.1] aquela redinha que brilha quando esquenta, e ela precisava do toro.
+[   32.9-   38.1] Antes da luz elétrica chegar às casas, foram vendidas bilhões dessas camisas pelo mundo.
+[   38.6-   43.3] Pouco depois, a mesma areia preta apareceu em Guarapari, no Espírito Santo.
+[   44.1-   49.4] Até a Primeira Guerra Mundial, o Brasil tirava de 3 a 4 mil toneladas de monazita por ano
+[   49.4-   53.7] e chegou a liderar o fornecimento mundial, até ser passado pela Índia.
+[   53.7-   57.8] Quase todo o lucro, porém, ficava com quem comprava lá fora.
+[   58.3-   60.2] A parte que mais me orgulha veio depois.
+[   61.0-   65.8] Em São Paulo, uma empresa chamada Orquima, dirigida pelo químico Powell Krumholtz,
+[   66.6-   69.6] aprendeu a separar esses elementos com altíssima pureza.
+[   70.2-   75.8] Nas décadas de 40 e 50, ela virou a principal produtora do mundo de óxido de Europio puro.
+[   76.5-   81.6] E esse Europio, feito no Brasil, foi usado nas barras que controlavam o reator do Nautilus,
+[   81.6-   84.1] o primeiro submarino nuclear dos Estados Unidos.
+[   84.6-   87.7] A separação, essa etapa que hoje quase sua China domina,
+[   88.1-   90.8] uma fábrica paulista fazia 70 anos atrás.
+[   91.4-   97.3] Como a monazita também carrega torio e urânio, o governo passou a tratar o mineral como material nuclear
+[   97.3-   99.9] e essa indústria foi encolhendo até parar.
+[  100.7-  104.3] No começo dos anos 2000, a produção estatal foi desativada.
+[  104.7-  109.6] Ou seja, o Brasil não está aprendendo do zero, está retomando um conhecimento que já teve.
+[  109.6-  111.6] Goiás já viveu isso antes.
+[  112.5-  118.2] Há 300 anos, o ouro trouxe os bandeirantes e fez nascer as primeiras vilas do estado.
+[  118.8-  122.6] Depois vieram os ciclos do gado, da soja e do amianto.
+[  123.1-  128.9] Em cada um deles, a riqueza saiu do chão Goiano e foi transformada em outro lugar.
+[  129.5-  133.6] A pergunta que Minasul faz agora é, se o ciclo das terras raras vai ser diferente?
