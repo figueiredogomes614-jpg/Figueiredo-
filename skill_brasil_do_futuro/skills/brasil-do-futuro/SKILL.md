@@ -42,6 +42,7 @@ O Radar é azul-marinho + dourado, dinâmico, chicote lateral. O Brasil do Futur
 3. **Cartões dourados de número:** número grande dourado sobre verde-escuro + uma comparação brasileira embaixo (Maracanã, Belo Horizonte, distância entre capitais).
 4. **Corte por dentro (3D simples):** camadas do solo, máquina, obra, o que não se vê.
 5. **Linha do tempo dourada:** liga o passado do Brasil ao presente (ex.: ciclo do ouro → terras raras).
+6. **Mosaico 2×2 (pedido do usuário, o mesmo do Radar):** pelo menos um em todo vídeo. São 4 fotos ou vídeos em tela cheia, separados por uma fresta fina; cada quadro entra na palavra que o cita, com leve zoom e uma etiqueta dourada curta no canto de baixo ("CELULAR", "FONE", "CARRO ELÉTRICO", "TURBINA EÓLICA"). Usar quando a narração lista 4 coisas seguidas (onde algo é usado, quem disputa, o que a obra muda). Modelo pronto: `assets/mosaico4.tsx`.
 
 ### Mapas (pedido do usuário, depois do vídeo do vulcão)
 - **Melhor resolução sempre:** o mapa não pode ficar borrado no zoom. Antes de montar, procure a base mais nítida para cada nível de zoom: mundo (EOX Sentinel-2 / NASA Blue Marble em alta), país, região e satélite detalhado do lugar (EOX em zoom alto, baixado em blocos com `eox.py`). Regra prática: a imagem da camada precisa ter, na área que aparece na tela, pelo menos a largura do vídeo (1920 px). Se ampliar além disso, troque para a próxima camada mais detalhada. Confira em still de 960 px se o contorno e o terreno estão nítidos.
