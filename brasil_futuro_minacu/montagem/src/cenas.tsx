@@ -55,6 +55,7 @@ export const Cenas: React.FC = () => {
         <Desce camadas={["brasil", "goias", "lagos", "minacu"]} path={[
           {t: 0, lat: -14, lon: -52, span: 60}, {t: 2.6, lat: -14.2, lon: -48.6, span: 12}, {t: 5.2, lat: -13.6, lon: -48.35, span: 1.6}, {t: 7.6, lat: -13.51, lon: -48.33, span: 0.5}, {t: 11.5, lat: -13.51, lon: -48.33, span: 0.42}]}>
           <Pin p={CID} at={r(15.98)} t="Minaçu" sub="norte de Goiás" />
+          <PinCartao p={CID} at={r(16.2)} img="acervo/minacu1.jpg" leg="Minaçu (GO)" cred="Foto: EditorGoiano (CC BY-SA 4.0) / Wikimedia Commons" canto="nw" />
         </Desce>
         <De de={r(16.98)}><Ja ate={r(21.9)}>{TG("27 mil habitantes · 500 km de Goiânia", r(16.98))}</Ja></De>
         <De de={r(22.0)}>{TG("“Os dias contados”", r(22.06), "há poucos anos")}</De>
@@ -502,7 +503,8 @@ export const Cenas: React.FC = () => {
       {(r = rr(595.94), null)}
       <Sc a={595.94} b={626.1}>
         <Geo m="minacu" cams={[{t: 0, lat: -13.53, lon: -48.216, z: 4.2}, {t: 30, lat: -13.53, lon: -48.214, z: 5.6}]}>
-          <Pin p={CID} at={r(596.2)} t="Minaçu hoje" />
+          <Pin p={CID} at={r(596.2)} t="Minaçu hoje" lado="e" />
+          <PinCartao p={CID} at={r(596.5)} img="acervo/minacu2.jpg" leg="Minaçu hoje" cred="Foto: EditorGoiano (CC BY-SA 4.0) / Wikimedia Commons" canto="ne" />
         </Geo>
         <De de={r(601.96)}><Ja ate={r(606.8)}>{TG("Terreno: R$ 30 mil → R$ 50 a 60 mil", r(601.96))}</Ja></De>
         <De de={r(606.9)}><Ja ate={r(612.4)}>{TG("Escola reaberta em 2024: 300 alunos", r(606.9))}</Ja></De>
