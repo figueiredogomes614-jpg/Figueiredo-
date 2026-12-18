@@ -42,4 +42,4 @@ Comenta aí: a Ucrânia fecha o corredor russo até o Oskil antes do fim do inve
 #LinhaDeFrente #Ucrania #GuerraNaUcrania
 
 ## Tags (colar no campo de tags do YouTube)
-guerra na ucrania, ucrania, russia, ucrania x russia, guerra ucrania russia hoje, noticias da guerra, mapa da guerra, linha de frente, borova, rio oskil, oskil, kupiansk, lyman, kharkiv, luhansk, lozova, contraofensiva ucraniana, avanço ucraniano, ucrania retoma territorio, deepstate, isw, 3ª brigada de assalto, 77ª brigada aeromovel, zelensky, front ucraniano, guerra hoje
+guerra na ucrania, ucrania, russia, ucrania x russia, guerra ucrania russia hoje, noticias da guerra, mapa da guerra, linha de frente, borova, rio oskil, oskil, kupiansk, lyman, kharkiv, luhansk, lozova, contraofensiva ucraniana, avanço ucraniano, ucrania retoma territorio, deepstate, isw, 3ª brigada de assalto, 77ª brigada aeromovel, front ucraniano, guerra hoje
