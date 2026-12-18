@@ -4,6 +4,7 @@ import {AbsoluteFill, Audio, interpolate, staticFile, Sequence} from "remotion";
 import {Grain, f, TEMA} from "./lib";
 TEMA.cor = "#f6c847"; TEMA.escuro = "#0b3d2e"; TEMA.claro = "#fff3c4";
 import {Cenas} from "./cenas";
+import {T, TOTAL as TOTAL_} from "./tempo";
 
 export {LARGURA, ALTURA, TOTAL} from "./tempo";
 
@@ -50,8 +51,8 @@ export const FX: [string, number, number?][] = [
 const Som: React.FC = () => (
   <>
     <Audio src={staticFile("audio/narracao.wav")} />
-    {TRILHA.map(([a, l, de, ate, ini], k) => <Music key={k} file={a} vol={vol(l)} from={de} to={ate} startAt={ini} />)}
-    {FX.map(([n, at, v], k) => <Fx key={"fx" + k} n={n} at={at} v={v ?? 0.25} />)}
+    {TRILHA.map(([a, l, de, ate, ini], k) => <Music key={k} file={a} vol={vol(l)} from={T(de)} to={Math.min(T(ate), TOTAL_)} startAt={ini} />)}
+    {FX.map(([n, at, v], k) => <Fx key={"fx" + k} n={n} at={T(at)} v={v ?? 0.25} />)}
   </>
 );
 export const Video: React.FC = () => (

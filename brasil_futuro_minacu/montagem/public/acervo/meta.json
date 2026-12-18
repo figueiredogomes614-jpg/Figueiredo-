@@ -242,19 +242,31 @@
  "navio": {
   "arq": "navio.jpg",
   "lic": "CC-BY-SA-3.0",
-  "autor": "?",
+  "autor": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;fo",
   "nome": "Aerial photograph of a cargo ship.jpg"
  },
  "navio2": {
   "arq": "navio2.jpg",
   "lic": "CC-BY-SA-4.0",
-  "autor": "?",
+  "autor": "Photograph by Mike Peel ( www.mikepeel.net ).",
   "nome": "At Santos, Brazil 2017 097 (cropped).jpg"
  },
  "minacu1": {
   "arq": "minacu1.jpg",
   "lic": "CC-BY-SA-4.0",
-  "autor": "?",
+  "autor": "EditorGoiano",
   "nome": "1673542321edRwyLnlCj.jpg"
+ },
+ "casa_branca": {
+  "arq": "casa_branca.jpg",
+  "lic": "CC-BY-SA-4.0",
+  "autor": "(top) Cezary p (bottom) MattWade",
+  "nome": "White House north and south sides.jpg"
+ },
+ "vila_furnas": {
+  "arq": "vila_furnas.jpg",
+  "lic": "CC-BY-3.0",
+  "autor": "PradoJuliano",
+  "nome": "Vila de Furnas, Minaçu - GO, Brazil - panoramio.jpg"
  }
 }

@@ -3,7 +3,7 @@
 import React from "react";
 import {Sequence} from "remotion";
 import {Geo, Pin, Tag, Rota, GeoTxt, Etapas, Credito} from "./geo";
-import {Sc, rr, W, H} from "./tempo";
+import {Sc, rr, W, H, T} from "./tempo";
 import {Numero, Tempo, Ja, De} from "./util";
 import {Ft} from "./fotos";
 import {Faixa, Itens, PinCartao, Mosaico, Janela} from "./extra2d";
@@ -20,8 +20,8 @@ const MIN: P = [-13.53, -48.22];
 const CRED_SV = "Imagens: Serra Verde (divulgação)";
 const VERM = "#E5484D", AZUL = "#5fb3ff";
 
-const BOT = (de: number) => <Sequence from={f(de)} durationInFrames={180} layout="none"><BotaoInscrever canal="futuro" /></Sequence>;
-const CHI = (de: number) => <Sequence from={f(de)} durationInFrames={24} layout="none"><Chicote /></Sequence>;
+const BOT = (de: number) => <Sequence from={f(T(de))} durationInFrames={180} layout="none"><BotaoInscrever canal="futuro" /></Sequence>;
+const CHI = (de: number) => <Sequence from={f(T(de))} durationInFrames={24} layout="none"><Chicote /></Sequence>;
 const TG = (t: string, at: number, sub?: string) => <Tag t={t} sub={sub} x={W * 0.05} y={H * 0.84} at={at} size={44} />;
 const TGtop = (t: string, at: number, sub?: string) => <Tag t={t} sub={sub} x={W * 0.05} y={H * 0.13} at={at} size={44} />;
 
@@ -81,11 +81,13 @@ export const Cenas: React.FC = () => {
       {(r = rr(38.8), null)}
       <Sc a={38.8} b={42.78}>
         <Geo m="mundo2" cams={[{t: 0, lat: 12, lon: 20, z: 1.55}, {t: 4, lat: 12, lon: 20, z: 1.62}]}>
-          <Pin p={WAS} at={r(38.92)} t="Washington" lado="e" />
+          <Pin p={WAS} at={r(38.92)} t="Washington" />
           <Pin p={PEQ} at={r(39.4)} t="Pequim" cor={VERM} lado="e" />
           <Rota a={WAS} b={MIN} at={r(40.1)} dur={1.2} />
           <Rota a={PEQ} b={MIN} at={r(40.1)} dur={1.4} cor={VERM} />
           <Brilho p={MIN} at={r(41.2)} />
+          <PinCartao p={WAS} at={r(38.95)} ate={r(39.66)} img="acervo/casa_branca.jpg" leg="Washington · Casa Branca" cred="Foto: Cezary p (CC BY-SA 4.0) / Wikimedia Commons" canto="se" />
+          <PinCartao p={PEQ} at={r(39.7)} img="acervo/xi.jpg" leg="Pequim · governo chinês" cred="Foto: Palácio do Planalto (CC BY 2.0)" canto="se" />
         </Geo>
       </Sc>
       {(r = rr(42.78), null)}
@@ -104,6 +106,7 @@ export const Cenas: React.FC = () => {
       <Sc a={54.66} b={63.16}>
         <Geo m="minacu" cams={[{t: 0, lat: -13.525, lon: -48.235, z: 3.6}, {t: 8.5, lat: -13.525, lon: -48.235, z: 4.4}]}>
           <Pin p={CID} at={r(55.0)} t="Minaçu" />
+          <PinCartao p={CID} at={r(55.3)} img="acervo/minacu1.jpg" leg="Minaçu (GO)" cred="Foto: EditorGoiano (CC BY-SA 4.0) / Wikimedia Commons" canto="ne" />
         </Geo>
         <De de={r(58.42)}><Faixa t="MINA + AÇU" sub="“açu”: grande, em tupi" at={r(58.42)} y={H * 0.8} size={110} /></De>
       </Sc>
