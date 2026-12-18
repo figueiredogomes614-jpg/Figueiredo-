@@ -6,7 +6,7 @@ import {Geo, Pin, Tag, Rota, GeoTxt, Etapas, Credito} from "./geo";
 import {Sc, rr, W, H, T} from "./tempo";
 import {Numero, Tempo, Ja, De} from "./util";
 import {Ft} from "./fotos";
-import {Faixa, Itens, PinCartao, Mosaico, Janela} from "./extra2d";
+import {Faixa, Itens, PinCartao, Mosaico, Mosaico4, Janela} from "./extra2d";
 import {Comentario} from "./tunel2d";
 import {f, Flash, Clip, KB} from "./lib";
 import {BotaoInscrever} from "./BotaoInscrever";
@@ -200,7 +200,7 @@ export const Cenas: React.FC = () => {
       </Sc>
       {(r = rr(168.36), null)}
       <Sc a={168.36} b={175.66}>
-        <Mosaico cred="Fotos: Wikimedia Commons (licenças livres)" itens={[
+        <Mosaico4 cred="Fotos: Wikimedia Commons (licenças livres)" itens={[
           {img: "acervo/celular.jpg", leg: "Celular", at: r(169.56)},
           {img: "acervo/fone.jpg", leg: "Fone", at: r(170.5)},
           {img: "acervo/carro_eletrico2.jpg", leg: "Carro elétrico", at: r(171.8)},
@@ -249,15 +249,15 @@ export const Cenas: React.FC = () => {
         {TG("Serra Verde", r(220.4), "empresa que explora Pela Ema")}
       </Sc>
       {(r = rr(225.7), null)}
-      <Sc a={225.7} b={233.5}>
+      <Sc a={225.7} b={232.2}>
         <Geo m="pelaema" cams={[{t: 0, lat: -13.497, lon: -48.52, z: 1.9}, {t: 13.3, lat: -13.497, lon: -48.51, z: 2.6}]}>
           <Pin p={PE} at={r(225.8)} t="Pela Ema" sub="Minaçu (GO)" />
         </Geo>
         <De de={r(224.0)}><Ja ate={r(228.3)}>{TGtop("Quase 14 anos: da pesquisa à mina", r(224.22))}</Ja></De>
-        <De de={r(229.94)}><Ja ate={r(233.5)}>{TGtop("Produção comercial: janeiro de 2024", r(229.94))}</Ja></De>
+        <De de={r(229.94)}><Ja ate={r(232.2)}>{TGtop("Produção comercial: janeiro de 2024", r(229.94))}</Ja></De>
       </Sc>
-      {(r = rr(233.5), null)}
-      <Sc a={233.5} b={238.98}>
+      {(r = rr(232.2), null)}
+      <Sc a={232.2} b={238.98}>
         <Clip s="videos/usina1.mp4" de={86.3} z={[1.02, 1.1]} />
         {TGtop("Única em grande escala fora da Ásia", r(233.62), "dos 4 elementos do ímã · segundo a empresa")}
       </Sc>
@@ -429,14 +429,14 @@ export const Cenas: React.FC = () => {
         <De de={r(477.16)}>{TGtop("Monazita: terras raras + tório", r(477.16))}</De>
       </Sc>
       {(r = rr(481.0), null)}
-      <Sc a={481.0} b={485.8}>
-        <Geo m="mundo2" cams={[{t: 0, lat: 15, lon: -20, z: 2.6}, {t: 4.8, lat: 20, lon: -15, z: 2.8}]}>
+      <Sc a={481.0} b={483.4}>
+        <Geo m="mundo2" cams={[{t: 0, lat: 15, lon: -20, z: 2.6}, {t: 2.4, lat: 20, lon: -15, z: 2.8}]}>
           <Pin p={PRADO} at={r(481.0)} t="Prado" lado="e" />
           <Rota a={PRADO} b={HAMB} at={r(481.6)} dur={1.6} t="⚓ destino: Europa" />
         </Geo>
       </Sc>
-      {(r = rr(485.8), null)}
-      <Sc a={485.8} b={494.39}>
+      {(r = rr(483.4), null)}
+      <Sc a={483.4} b={494.39}>
         <Ft k="auer" z={[1.0, 1.08]} fit="contain" />
         <Ja ate={r(490.0)}>{TG("Carl Auer von Welsbach", r(485.86), "químico austríaco")}</Ja>
         <De de={r(490.12)}>{TG("A camisa do lampião precisava do tório", r(490.12))}</De>
@@ -467,11 +467,7 @@ export const Cenas: React.FC = () => {
         <Faixa t="O LUCRO FICAVA LÁ FORA" at={r(516.0)} y={H * 0.82} size={76} />
       </Sc>
       {(r = rr(522.3), null)}
-      <Sc a={522.3} b={524.1}>
-        <Ft k="ree_oxidos" z={[1.02, 1.08]} />
-      </Sc>
-      {(r = rr(524.1), null)}
-      <Sc a={524.1} b={531.5}>
+      <Sc a={522.3} b={531.5}>
         <Ft k="krumholz" z={[1.0, 1.1]} pos="50% 30%" />
         {TG("Orquima · São Paulo", r(524.14), "dirigida pelo químico Pawel Krumholz")}
         <De de={r(529.0)}>{TGtop("Separação com altíssima pureza", r(529.0))}</De>
@@ -604,13 +600,13 @@ export const Cenas: React.FC = () => {
         <De de={r(723.48)}><Faixa t="APRENDER A SEPARAR E VENDER PRONTO" at={r(726.32)} y={H * 0.5} size={72} /></De>
       </Sc>
       {(r = rr(728.7), null)}
-      <Sc a={728.7} b={734.4}>
+      <Sc a={728.7} b={733.6}>
         <Clip s="videos/mineracao1.mp4" de={25} z={[1.02, 1.1]} />
         {TGtop("Sobreviveu ao fim de um minério…", r(728.9), "e está sentada em cima de outro")}
       </Sc>
-      {(r = rr(734.4), null)}
-      <Sc a={734.4} b={743.22}>
-        <Geo m="mundo2" cams={[{t: 0, lat: 12, lon: 5, z: 1.6}, {t: 8.8, lat: 5, lon: -20, z: 2.0}]}>
+      {(r = rr(733.6), null)}
+      <Sc a={733.6} b={743.22}>
+        <Geo m="mundo2" cams={[{t: 0, lat: 12, lon: 5, z: 1.6}, {t: 9.6, lat: 5, lon: -20, z: 2.0}]}>
           <Rota a={WAS} b={MIN} at={r(734.52)} dur={1.2} />
           <Rota a={PEQ} b={MIN} at={r(734.52)} dur={1.4} cor={VERM} />
           <Brilho p={MIN} at={r(735.6)} />

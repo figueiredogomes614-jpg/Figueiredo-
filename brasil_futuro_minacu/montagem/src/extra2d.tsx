@@ -206,6 +206,31 @@ export const Mosaico: React.FC<{itens: {img?: string; txt?: string; leg: string;
   );
 };
 
+/** Mosaico 2x2 em tela cheia (o mesmo do Radar): 4 fotos entram uma a uma na palavra, cada uma com etiqueta dourada. */
+export const Mosaico4: React.FC<{itens: {img?: string; v?: string; vde?: number; leg: string; at: number}[]; cred: string}> = ({itens, cred}) => {
+  const fr = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const G = 14, w = (1920 - 3 * G) / 2, h = (1080 - 3 * G) / 2;
+  return (
+    <AbsoluteFill style={{background: "#06261c"}}>
+      {itens.map((it, k) => {
+        if (fr < f(it.at)) return null;
+        const sp = spring({frame: fr - f(it.at), fps, config: {damping: 15}});
+        const x = G + (k % 2) * (w + G), y = G + Math.floor(k / 2) * (h + G);
+        const z = 1.05 + 0.08 * ((fr - f(it.at)) / 300);
+        return (
+          <div key={k} style={{position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", borderRadius: 10, opacity: sp, transform: `scale(${0.9 + 0.1 * sp})`}}>
+            {it.img && <Img src={staticFile(it.img)} style={{width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z})`, filter: "saturate(1.1) contrast(1.05)"}} />}
+            {it.v && <Sequence from={f(it.at)} layout="none"><OffthreadVideo src={staticFile(it.v)} startFrom={Math.round((it.vde ?? 0) * fps)} muted style={{width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z})`}} /></Sequence>}
+            <div style={{position: "absolute", left: 20, bottom: 18, background: COR.ouro, padding: "6px 18px", fontFamily: MONT, fontWeight: 900, fontSize: 46, color: "#06261c", textTransform: "uppercase"}}>{it.leg}</div>
+          </div>
+        );
+      })}
+      <div style={{position: "absolute", right: 28, bottom: 20, fontFamily: MONT, fontWeight: 600, fontSize: 19, color: "white", opacity: 0.7, textShadow: "0 1px 4px #000"}}>{cred}</div>
+    </AbsoluteFill>
+  );
+};
+
 /** Janela que abre de lado (sem cobrir o centro): borda dourada, abre como cortina a partir da lateral, legenda e crédito embaixo. */
 export const Janela: React.FC<{at: number; ate?: number; img?: string; v?: string; vde?: number; leg: string; cred: string; lado?: "d" | "e"; y?: number; Wc?: number}> = ({at, ate = 9999, img, v, vde = 0, leg, cred, lado = "d", y = 170, Wc = 720}) => {
   const fr = useCurrentFrame();

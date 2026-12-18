@@ -88,6 +88,7 @@ export const Clip: React.FC<{s: string; de?: number; z?: [number, number]; x?: [
         transform: `translateX(${interpolate(e, [0, 1], x)}px) scale(${interpolate(e, [0, 1], z)})`}} />
       {tone === "red" && <AbsoluteFill style={{backgroundColor: TEMA.cor, mixBlendMode: "multiply", opacity: 0.85}} />}
       {dark > 0 && <AbsoluteFill style={{backgroundColor: "black", opacity: dark}} />}
+      {/mineracao1|usina1/.test(s) && <div style={{position: "absolute", right: 28, bottom: 20, fontFamily: MONT, fontWeight: 600, fontSize: 20, color: "white", opacity: 0.6, textShadow: "0 1px 4px #000"}}>Imagem ilustrativa</div>}
     </AbsoluteFill>
   );
 };
